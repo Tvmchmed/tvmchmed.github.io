@@ -105,11 +105,105 @@ html,body { margin:0; height:100%; background:radial-gradient(circle at 50% 0%, 
 #people .tbtns { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
 #toast { position:absolute; left:50%; top:70px; transform:translateX(-50%); background:#0f2b6b; border:1px solid var(--gold2); padding:8px 14px; border-radius:999px;
   font-size:13px; display:none; z-index:10; }
+
+/* ---------- 11.63 MedSphere Plus ---------- */
+#more { display:none; position:absolute; left:50%; transform:translateX(-50%); bottom:92px; width:min(560px, 96vw); max-height:calc(100% - 170px); overflow:auto;
+  background:#0b1a47; border:1px solid var(--gold2); border-radius:18px; padding:12px; z-index:7; box-shadow:0 10px 40px rgba(0,0,0,.5); }
+#more h3 { margin:2px 4px 8px; color:var(--gold); font-size:15px; }
+#more .grid2 { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:8px; }
+#more .tool { display:flex; align-items:center; gap:10px; text-align:left; background:linear-gradient(145deg,#12306e,#0a1d52); border:1px solid #2a4590; color:var(--text);
+  border-radius:14px; padding:10px 12px; font-size:13px; cursor:pointer; min-height:56px; }
+#more .tool b { display:block; font-size:14px; color:#fff; }
+#more .tool small { display:block; color:var(--muted); font-size:11px; margin-top:1px; }
+#more .tool .ic { font-size:22px; flex:0 0 26px; text-align:center; }
+#more .tool.on { border-color:var(--cyan); box-shadow:0 0 0 1px var(--cyan) inset; }
+#more .tool.on b::after { content:'  ON'; color:var(--cyan); font-size:11px; }
+#more .sec { color:var(--muted); font-size:11px; letter-spacing:.08em; margin:12px 4px 6px; text-transform:uppercase; }
+.sheet { display:none; position:absolute; left:50%; transform:translateX(-50%); top:64px; bottom:92px; width:min(560px, 96vw); overflow:auto; background:#0b1a47;
+  border:1px solid var(--gold2); border-radius:18px; padding:12px 14px; z-index:8; box-shadow:0 10px 40px rgba(0,0,0,.5); }
+.sheet h3 { margin:0 0 8px; color:var(--gold); font-size:16px; display:flex; align-items:center; gap:8px; }
+.sheet h3 span { flex:1; }
+.sheet h3 button { background:transparent; border:0; color:var(--muted); font-size:18px; }
+.sheet p { color:var(--muted); font-size:13px; margin:4px 0 8px; }
+.sheet textarea, .sheet input:not([type]), .sheet input[type=text], .sheet select { width:100%; background:#10245a; color:var(--text); border:1px solid #2a4590; border-radius:10px; padding:8px 10px; font:inherit; font-size:14px; margin:3px 0; }
+.sheet .row2 { display:flex; gap:8px; flex-wrap:wrap; margin:6px 0; }
+.btn { background:transparent; border:1px solid var(--gold2); color:var(--gold); border-radius:999px; padding:7px 14px; font-size:13px; cursor:pointer; }
+.btn.gold { background:linear-gradient(135deg, var(--gold), var(--gold2)); color:var(--navy); font-weight:700; border:0; }
+.btn.red { border-color:var(--red); color:#fca5a5; }
+.btn.cyan { border-color:var(--cyan); color:var(--cyan); }
+.btn:disabled { opacity:.45; }
+.card2 { border:1px solid #2a4590; border-radius:12px; padding:10px 12px; margin:8px 0; background:rgba(16,36,90,.6); font-size:14px; }
+.card2 b { color:var(--gold); }
+.card2 ul { margin:4px 0; padding-left:20px; }
+.card2 li { margin:3px 0; }
+#caps { position:absolute; left:50%; transform:translateX(-50%); bottom:92px; width:min(820px, 94vw); z-index:6; pointer-events:none; display:flex; flex-direction:column; gap:4px; align-items:center; }
+#caps div { background:rgba(0,0,0,.72); color:#fff; padding:6px 12px; border-radius:10px; font-size:17px; line-height:1.35; max-width:100%; text-align:center; }
+#caps div b { color:var(--gold); font-weight:600; margin-right:6px; }
+#caps div.old { opacity:.6; font-size:15px; }
+#badges { position:absolute; top:62px; left:10px; z-index:6; display:flex; gap:6px; flex-wrap:wrap; pointer-events:none; }
+#badges span { font-size:12px; padding:3px 10px; border-radius:999px; background:rgba(5,12,40,.8); border:1px solid #2a4590; }
+#badges .rec { border-color:var(--red); color:#fecaca; animation:blink 1.4s infinite; }
+#badges .chap { border-color:var(--gold2); color:var(--gold); }
+#badges .bo { border-color:var(--cyan); color:var(--cyan); }
+#badges .low { border-color:#a3e635; color:#d9f99d; }
+#badges .gr { border-color:#c084fc; color:#e9d5ff; }
+#board { display:none; flex:1 1 62%; min-height:0; position:relative; background:#111; border:2px solid var(--cyan); border-radius:14px; overflow:hidden; }
+#board canvas { position:absolute; inset:0; width:100%; height:100%; touch-action:none; }
+#boardBar { position:absolute; left:6px; right:6px; top:6px; display:flex; gap:5px; flex-wrap:wrap; z-index:2; align-items:center; }
+#boardBar button { width:34px; height:34px; border-radius:50%; border:2px solid rgba(255,255,255,.35); background:#10245a; color:#fff; font-size:15px; padding:0; }
+#boardBar button.sel { border-color:#fff; box-shadow:0 0 0 2px var(--cyan); }
+#boardBar .wide { width:auto; border-radius:999px; padding:0 12px; font-size:12px; }
+#boardBar .who { color:#fff; font-size:12px; background:rgba(0,0,0,.55); padding:4px 10px; border-radius:999px; }
+#boardPrep { position:absolute; left:50%; bottom:10px; transform:translateX(-50%); z-index:3; display:flex; gap:8px; background:rgba(5,12,40,.9); padding:8px 10px; border-radius:999px; border:1px solid var(--gold2); }
+#quiz { display:none; position:absolute; inset:0; z-index:9; background:radial-gradient(circle at 50% 20%, rgba(30,27,75,.97), rgba(7,18,51,.98)); padding:18px; overflow:auto; }
+#quiz .qwrap { max-width:640px; margin:0 auto; text-align:center; }
+#quiz .qn { color:#c4b5fd; font-size:13px; letter-spacing:.08em; }
+#quiz .qq { font-size:21px; font-weight:700; margin:10px 0 16px; line-height:1.3; }
+#quiz .ring { width:74px; height:74px; margin:0 auto 10px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:26px; font-weight:800;
+  background:conic-gradient(var(--gold) var(--pct, 100%), rgba(255,255,255,.1) 0); }
+#quiz .ring span { width:60px; height:60px; border-radius:50%; background:#1e1b4b; display:flex; align-items:center; justify-content:center; }
+#quiz .opts { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+@media (max-width:520px) { #quiz .opts { grid-template-columns:1fr; } }
+#quiz .opts button { min-height:64px; border-radius:16px; border:0; color:#fff; font-size:16px; font-weight:600; padding:10px; text-align:left; display:flex; gap:10px; align-items:center; }
+#quiz .opts button i { font-style:normal; width:30px; height:30px; flex:0 0 30px; border-radius:50%; background:rgba(255,255,255,.25); display:flex; align-items:center; justify-content:center; }
+#quiz .opts button:nth-child(1) { background:#7c3aed; } #quiz .opts button:nth-child(2) { background:#0891b2; }
+#quiz .opts button:nth-child(3) { background:#d97706; } #quiz .opts button:nth-child(4) { background:#db2777; }
+#quiz .opts button.dim { opacity:.35; } #quiz .opts button.pick { outline:3px solid #fff; } #quiz .opts button.right { outline:3px solid #4ade80; opacity:1; }
+#quiz .lb { margin:16px auto 0; max-width:420px; text-align:left; }
+#quiz .lb div { display:flex; gap:10px; padding:8px 12px; border-radius:12px; margin:5px 0; background:rgba(255,255,255,.07); font-size:15px; }
+#quiz .lb div span { flex:1; } #quiz .lb div.me { background:rgba(253,224,71,.18); border:1px solid #fde047; }
+#quiz .close { position:absolute; top:12px; right:14px; }
+.tile.stage { grid-column:span 2; grid-row:span 2; }
+body.gr #grid { grid-template-columns:repeat(auto-fill, minmax(120px, 1fr)); grid-auto-rows:minmax(84px, 1fr); }
+body.gr .tile:not(.stage) { opacity:.92; }
+.tile .tagx { position:absolute; top:6px; left:8px; font-size:11px; padding:2px 8px; border-radius:999px; background:rgba(0,0,0,.6); color:var(--gold); }
+.tile.floor { border-color:#c084fc; box-shadow:0 0 16px rgba(192,132,252,.7); }
+.grp { border:1px solid #2a4590; border-radius:12px; padding:8px 10px; margin:6px 0; }
+.grp b { color:var(--cyan); }
+.grp .pp { display:flex; flex-wrap:wrap; gap:5px; margin-top:6px; }
+.grp .pp button { background:#10245a; border:1px solid #2a4590; color:var(--text); border-radius:999px; padding:4px 10px; font-size:12px; }
+.mini { display:flex; gap:6px; flex-wrap:wrap; margin:6px 0; }
+.mini .tab { background:transparent; border:1px solid var(--gold2); color:var(--gold); border-radius:999px; padding:5px 11px; font-size:12px; }
+.mini .tab.sel { background:linear-gradient(135deg, var(--gold), var(--gold2)); color:var(--navy); font-weight:700; }
+#case table { border-collapse:collapse; font-size:12px; margin-top:6px; width:100%; }
+#case td, #case th { border-bottom:1px solid rgba(255,255,255,.1); padding:4px 6px; text-align:left; white-space:nowrap; }
+#case th { color:var(--cyan); font-weight:600; }
+#case .tbl { overflow:auto; }
+#case .thumbs { display:flex; gap:8px; flex-wrap:wrap; margin-top:6px; }
+#case .thumbs button { background:#10245a; border:1px solid #2a4590; color:var(--text); border-radius:10px; padding:8px 10px; font-size:12px; text-align:left; }
+#case svg { width:100%; height:120px; margin-top:4px; }
+body.hasb #stage { top:86px; }
+@media (max-width:400px) { #bar { gap:3px; padding:0 4px env(safe-area-inset-bottom); } #bar button { width:36px; height:36px; font-size:16px; } #bar button.leave { width:44px; } }
 </style>
 </head>
 <body>
 <div id="top"><img src="medsphere-icon.png" alt=""><div id="title"><b>MedSphere</b><span id="count">Connecting…</span></div><div id="timer" hidden></div><div class="lock">🔒 End-to-end encrypted</div></div>
-<div id="stage"><div id="case" hidden></div><div id="screen"></div><div id="grid"></div></div>
+<div id="stage"><div id="case" hidden></div><div id="board"><canvas id="boardC"></canvas><div id="boardBar"></div></div><div id="screen"></div><div id="grid"></div></div>
+<div id="badges"></div>
+<div id="caps"></div>
+<div id="more"></div>
+<div id="sheet" class="sheet"></div>
+<div id="quiz"></div>
 <div id="people"></div>
 <div id="qaBox">
   <div class="tabs"><button id="tabQ" class="sel">❓ Questions <span id="qCount"></span></button><button id="tabP">📊 Polls <span id="pCount"></span></button><button id="tabC">🩺 Case</button><button id="qaClose" title="Close">✕</button></div>
@@ -142,12 +236,2058 @@ html,body { margin:0; height:100%; background:radial-gradient(circle at 50% 0%, 
   <button id="react" title="React">👍</button>
   <button id="qa" title="Questions and polls">💬<i id="qaDot"></i></button>
   <button id="ppl" title="Participants">👥</button>
+  <button id="moreBtn" title="More: captions, notes, recording, whiteboard, quiz">✨<i id="moreDot"></i></button>
   <button id="leave" class="leave" title="Leave">📞</button>
 </div>
 <div id="mark"></div>
 <div id="toast"></div>
 <div id="msg"><img src="medsphere-icon.png" alt="MedSphere"><b style="color:var(--gold);font-size:20px">MedSphere</b><p id="msgText">Connecting securely…</p></div>
 <script src="livekit-client.umd.js"></script>
-<script src="medsphere.js"></script>
+<script>
+/* TVMCHMED - Copyright (c) 2026 Dr. S. Rajkumar. All rights reserved. Proprietary. See LICENSE.txt. */
+/*
+ * MedSphere (10.60, questions and polls 10.61): the department's private meeting room on LiveKit with end-to-end encryption.
+ * The app opens this page with a members-only pass in the address fragment (never sent to any server):
+ *   #u=<LiveKit url>&t=<pass>&k=<encryption key>&r=<room>&n=<my name>&ti=<title>&h=<1 host>&f=<function url>&a=<login>&p=<apikey>
+ * The page refuses to join where end-to-end encryption is not supported. Nothing is recorded; the room has no record button,
+ * the Android app blocks screenshots and screen recording, and every viewer's name is watermarked across the screen.
+ */
+'use strict';
+(function () {
+  const LK = window.LivekitClient;
+  const $ = (id) => document.getElementById(id);
+  const P = {};
+  for (const kv of location.hash.replace(/^#/, '').split('&')) {
+    const i = kv.indexOf('=');
+    if (i > 0) P[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1));
+  }
+  // the pass must not stay in the address bar or the history
+  try { history.replaceState(null, '', location.pathname); } catch (e) { }
+  const host = P.h === '1';
+  const X = () => window.MSX || null;   // 11.63: MedSphere Plus (medsphere-plus.js): captions, notes, recording, board, quiz, rounds, breakouts
+  let room = null, joinedAt = 0, handUp = false, ended = false;
+
+  function toast(s) {
+    const t = $('toast');
+    t.textContent = s;
+    t.style.display = 'block';
+    clearTimeout(toast.h);
+    toast.h = setTimeout(() => { t.style.display = 'none'; }, 3200);
+  }
+
+  function message(text, button, onClick) {
+    $('msg').style.display = 'flex';
+    $('msgText').textContent = text;
+    const old = $('msg').querySelector('button');
+    if (old) old.remove();
+    if (button) {
+      const b = document.createElement('button');
+      b.textContent = button;
+      b.onclick = onClick;
+      $('msg').appendChild(b);
+    }
+  }
+
+  function watermark() {
+    const m = $('mark');
+    const when = new Date().toLocaleString('en-IN', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+    const s = (P.n || 'Member') + ' · ' + when + ' · TVMCHMED';
+    m.innerHTML = '';
+    for (let i = 0; i < 160; i++) {
+      const sp = document.createElement('span');
+      sp.textContent = s;
+      m.appendChild(sp);
+    }
+  }
+
+  function initials(n) {
+    const w = String(n || '?').replace(/^(dr|prof)\.?\s+/i, '').split(/\s+/).filter(Boolean);
+    return ((w[0] || '?')[0] + (w.length > 1 ? w[w.length - 1][0] : '')).toUpperCase();
+  }
+
+  // ---------- the tiles ----------
+
+  function tileOf(p) {
+    let t = document.getElementById('p-' + p.identity);
+    if (!t) {
+      t = document.createElement('div');
+      t.className = 'tile';
+      t.id = 'p-' + p.identity;
+      t.innerHTML = '<div class="av"><div></div></div><div class="nm"></div>';
+      $('grid').appendChild(t);
+    }
+    return t;
+  }
+
+  function draw() {
+    if (!room) return;
+    const all = [room.localParticipant, ...[...room.remoteParticipants.values()].filter((p) => !waitingP(p) && (!X() || X().visible(p)))];
+    const keep = new Set(all.map((p) => 'p-' + p.identity));
+    const waiting = [...room.remoteParticipants.values()].filter(waitingP).length;
+    if (host && waiting > draw.waiting) toast('🚪 Someone is in the waiting room: tap 👥 to let them in');
+    draw.waiting = waiting;
+    for (const el of [...$('grid').children]) if (!keep.has(el.id)) el.remove();
+    let screen = null;
+    for (const p of all) {
+      const t = tileOf(p);
+      const name = (p.name || p.identity) + (p === room.localParticipant ? ' (you)' : '');
+      const cam = p.getTrackPublication(LK.Track.Source.Camera);
+      const mic = p.getTrackPublication(LK.Track.Source.Microphone);
+      const sc = p.getTrackPublication(LK.Track.Source.ScreenShare);
+      if (sc && sc.track && !sc.isMuted) screen = { p, track: sc.track };
+      t.querySelector('.nm').textContent = (mic && !mic.isMuted ? '🎤 ' : '🔇 ') + name;
+      t.querySelector('.av div').textContent = initials(p.name || p.identity);
+      let v = t.querySelector('video');
+      if (cam && cam.track && !cam.isMuted && !(X() && X().noVideo(p))) {
+        if (!v) {
+          v = cam.track.attach();
+          v.muted = true;
+          t.insertBefore(v, t.firstChild);
+        } else if (v.srcObject !== cam.track.mediaStream) {
+          cam.track.attach(v);
+        }
+        t.querySelector('.av').style.display = 'none';
+      } else {
+        if (v) v.remove();
+        t.querySelector('.av').style.display = 'flex';
+      }
+      if (p === room.localParticipant && v) v.style.transform = 'scaleX(-1)';
+      const hand = (p.attributes || {}).hand === '1';
+      let h = t.querySelector('.hand');
+      if (hand && !h) {
+        h = document.createElement('div');
+        h.className = 'hand';
+        h.textContent = '✋';
+        t.appendChild(h);
+      } else if (!hand && h) h.remove();
+      t.classList.toggle('speaking', !!p.isSpeaking);
+    }
+    const box = $('screen');
+    if (screen) {
+      box.style.display = 'block';
+      let v = box.querySelector('video');
+      if (!v) {
+        v = document.createElement('video');
+        v.autoplay = true;
+        v.playsInline = true;
+        v.muted = true;
+        box.appendChild(v);
+      }
+      screen.track.attach(v);
+      box.title = 'Shared by ' + (screen.p.name || screen.p.identity);
+    } else {
+      box.style.display = 'none';
+      box.innerHTML = '';
+    }
+    $('count').textContent = all.length + (all.length === 1 ? ' person' : ' people') + ' in ' + (P.ti || 'the room');
+    const lp = room.localParticipant;
+    $('mic').className = lp.isMicrophoneEnabled ? '' : 'off';
+    $('cam').className = lp.isCameraEnabled ? '' : 'off';
+    $('share').className = lp.isScreenShareEnabled ? 'on' : '';
+    $('hand').className = handUp ? 'on' : '';
+    if ($('people').style.display === 'block') people();
+    if (X()) X().drew(all);
+  }
+
+  // remote voices play through hidden audio elements
+  function attachAudio(track) {
+    if (track.kind !== 'audio') return;
+    const a = track.attach();
+    a.style.display = 'none';
+    document.body.appendChild(a);
+  }
+
+  // ---------- the participants list (hosts: mute everyone, remove someone) ----------
+
+  async function hostAction(action, identity) {
+    try {
+      const r = await fetch(P.f, {
+        method: 'POST',
+        headers: { Authorization: 'Bearer ' + P.a, apikey: P.p, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action, room: P.r, identity }),
+      });
+      const j = await r.json();
+      toast(j.error ? j.error : action === 'muteall' ? 'Everyone else is muted' : action === 'admit' ? 'Let in' : 'Removed from the meeting');
+    } catch (e) {
+      toast('Could not reach the server');
+    }
+  }
+
+  function people() {
+    const box = $('people');
+    box.innerHTML = '<h3>In this meeting</h3>';
+    if (X()) X().people(box);
+    if (host) {
+      const b = document.createElement('button');
+      b.textContent = '🔇 Mute everyone else';
+      b.onclick = () => hostAction('muteall');
+      box.appendChild(b);
+      const tb = document.createElement('div');
+      tb.className = 'tbtns';
+      tb.innerHTML = '<span style="width:100%;font-size:12px;color:var(--muted)">⏱ Speaker timer</span>';
+      for (const m of [5, 10, 15, 20]) {
+        const x = document.createElement('button');
+        x.textContent = m + ' min';
+        x.onclick = () => startTimer(m);
+        tb.appendChild(x);
+      }
+      if (timerEnd) {
+        const x = document.createElement('button');
+        x.className = 'red';
+        x.textContent = 'Stop';
+        x.onclick = () => startTimer(0);
+        tb.appendChild(x);
+      }
+      box.appendChild(tb);
+      const wl = [...room.remoteParticipants.values()].filter(waitingP);
+      if (wl.length) {
+        const w = document.createElement('div');
+        w.className = 'wait';
+        w.textContent = '🚪 Waiting room (' + wl.length + ')';
+        box.appendChild(w);
+        for (const p of wl) {
+          const row = document.createElement('div');
+          row.className = 'row';
+          const s = document.createElement('span');
+          s.textContent = p.name || p.identity;
+          row.appendChild(s);
+          const a = document.createElement('button');
+          a.textContent = 'Let in';
+          a.onclick = () => { a.disabled = true; hostAction('admit', p.identity); };
+          row.appendChild(a);
+          box.appendChild(row);
+        }
+      }
+    }
+    const all = [room.localParticipant, ...[...room.remoteParticipants.values()].filter((p) => !waitingP(p))];
+    all.sort((x, y) => ((y.attributes || {}).hand === '1') - ((x.attributes || {}).hand === '1'));
+    for (const p of all) {
+      const row = document.createElement('div');
+      row.className = 'row';
+      const s = document.createElement('span');
+      s.textContent = ((p.attributes || {}).hand === '1' ? '✋ ' : '') + (p.name || p.identity) + (p === room.localParticipant ? ' (you)' : '') + (X() ? X().tag(p) : '');
+      row.appendChild(s);
+      if (host && p !== room.localParticipant) {
+        const r = document.createElement('button');
+        r.className = 'red';
+        r.textContent = 'Remove';
+        r.onclick = () => { if (confirm('Remove ' + (p.name || 'this person') + ' from the meeting?')) hostAction('remove', p.identity); };
+        row.appendChild(r);
+      }
+      box.appendChild(row);
+    }
+  }
+
+  function float(emoji) {
+    const f = document.createElement('div');
+    f.className = 'float';
+    f.textContent = emoji;
+    f.style.left = (10 + Math.random() * 75) + '%';
+    document.body.appendChild(f);
+    setTimeout(() => f.remove(), 2700);
+  }
+
+  // ---------- questions and polls (10.61) ----------
+  // Sent to everyone in the room over the meeting's data channel; nothing is stored anywhere. A host shares the current
+  // questions and polls with anyone who joins late.
+  const QS = new Map(), POLLS = new Map();
+  let qaTab = 'q';
+  const rid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+  const me = () => (room ? room.localParticipant.identity : 'me');
+  const isHost = (p) => { if (!p) return false; if (room && p === room.localParticipant) return host; try { return !!JSON.parse(p.metadata || '{}').host; } catch (e) { return false; } };
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  async function send(obj, to) {
+    if (!room) return;
+    try { await room.localParticipant.publishData(new TextEncoder().encode(JSON.stringify(obj)), to ? { reliable: true, destinationIdentities: to } : { reliable: true }); } catch (e) { }
+  }
+
+  function addQ(q) {
+    if (!q || !q.id || QS.has(q.id)) return false;
+    QS.set(q.id, { id: q.id, text: String(q.text || '').slice(0, 300), by: String(q.by || ''), at: q.at || Date.now(), ups: new Set(q.ups || []), done: !!q.done });
+    return true;
+  }
+  function addPoll(x) {
+    if (!x || !x.id || POLLS.has(x.id)) return false;
+    POLLS.set(x.id, { id: x.id, q: String(x.q || ''), opts: (x.opts || []).slice(0, 4).map(String), right: x.right === '' || x.right == null ? null : Number(x.right),
+      votes: new Map(x.votes || []), closed: !!x.closed, at: x.at || Date.now() });
+    return true;
+  }
+
+  function onData(d, p) {
+    const who = p ? p.identity : '';
+    if (d.ask && addQ(d.ask)) { if (!qaOpen() || qaTab !== 'q') dot(true); toast('❓ New question'); }
+    if (d.up && QS.has(d.up.id) && who) { const q = QS.get(d.up.id); if (d.up.on === false) q.ups.delete(who); else q.ups.add(who); }
+    if (d.done && isHost(p) && QS.has(d.done)) QS.get(d.done).done = true;
+    if (d.poll && isHost(p) && addPoll(d.poll)) { toast('📊 New poll: tap to answer'); openQa('p'); }
+    if (d.vote && POLLS.has(d.vote.id) && who && !POLLS.get(d.vote.id).closed) POLLS.get(d.vote.id).votes.set(who, Number(d.vote.i));
+    if (d.pclose && isHost(p) && POLLS.has(d.pclose)) { POLLS.get(d.pclose).closed = true; toast('📊 Poll closed: see the results'); }
+    if (d.timer && isHost(p)) setTimer(Number(d.timer.left) || 0);
+    if (d.case && d.case.id && !waitingP(p || {})) { showCase(d.case); toast('🩺 ' + (d.case.byName || 'A member') + ' is showing a case'); }
+    if (d.caseoff && shownCase && shownCase.id === d.caseoff) showCase(null);
+    if (d.sync && isHost(p)) {
+      if (d.sync.timer) setTimer(Number(d.sync.timer) || 0);
+      if (d.sync.case) showCase(d.sync.case);
+      for (const q of d.sync.q || []) { addQ(q); const o = QS.get(q.id); if (o) { for (const u of q.ups || []) o.ups.add(u); if (q.done) o.done = true; } }
+      for (const x of d.sync.polls || []) { addPoll(x); const o = POLLS.get(x.id); if (o) { for (const [k, v] of x.votes || []) o.votes.set(k, v); if (x.closed) o.closed = true; } }
+    }
+    drawQa();
+  }
+
+  function syncTo(identity) {
+    if (!host || (!QS.size && !POLLS.size && !timerEnd && !shownCase)) return;
+    send({ sync: {
+      timer: timerLeft(), case: shownCase,
+      q: [...QS.values()].map((q) => ({ id: q.id, text: q.text, by: q.by, at: q.at, ups: [...q.ups], done: q.done })),
+      polls: [...POLLS.values()].map((x) => ({ id: x.id, q: x.q, opts: x.opts, right: x.right, votes: [...x.votes], closed: x.closed, at: x.at })),
+    } }, [identity]);
+  }
+
+  const qaOpen = () => $('qaBox').style.display === 'block';
+  function dot(on) { $('qaDot').style.display = on ? 'block' : 'none'; }
+  function openQa(tab) {
+    $('qaBox').style.display = 'block';
+    $('people').style.display = 'none';
+    if (tab) qaTab = tab;
+    dot(false);
+    drawQa();
+  }
+
+  function drawQa() {
+    const open = [...QS.values()].filter((q) => !q.done).length, live = [...POLLS.values()].filter((x) => !x.closed).length;
+    $('qCount').textContent = open ? '(' + open + ')' : '';
+    $('pCount').textContent = live ? '(' + live + ')' : '';
+    $('tabQ').className = qaTab === 'q' ? 'sel' : '';
+    $('tabP').className = qaTab === 'p' ? 'sel' : '';
+    $('tabC').className = qaTab === 'c' ? 'sel' : '';
+    $('qPane').hidden = qaTab !== 'q';
+    $('pPane').hidden = qaTab !== 'p';
+    $('cPane').hidden = qaTab !== 'c';
+    if (qaTab === 'c' && qaOpen()) drawCases();
+    $('pMake').hidden = !host;
+    if (!qaOpen()) return;
+    // questions: most upvoted first, answered ones at the end
+    const qs = [...QS.values()].sort((a, b) => (a.done - b.done) || (b.ups.size - a.ups.size) || (a.at - b.at));
+    $('qList').innerHTML = qs.length ? '' : '<p style="color:var(--muted);font-size:13px">No questions yet. Ask the first one.</p>';
+    for (const q of qs) {
+      const row = document.createElement('div');
+      row.className = 'q' + (q.done ? ' done' : '');
+      const mine = q.ups.has(me());
+      row.innerHTML = '<button class="up' + (mine ? ' mine' : '') + '">▲<b>' + q.ups.size + '</b></button><div class="t">' + esc(q.text)
+        + '<small>' + (q.by ? esc(q.by) : 'Name hidden') + (q.done ? ' · answered' : '') + '</small></div>';
+      row.querySelector('.up').onclick = () => {
+        const on = !q.ups.has(me());
+        if (on) q.ups.add(me()); else q.ups.delete(me());
+        send({ up: { id: q.id, on } });
+        drawQa();
+      };
+      if (host && !q.done) {
+        const b = document.createElement('button');
+        b.textContent = '✓ Mark answered';
+        b.onclick = () => { q.done = true; send({ done: q.id }); drawQa(); };
+        row.querySelector('.t').appendChild(b);
+      }
+      $('qList').appendChild(row);
+    }
+    // polls: newest first
+    const ps = [...POLLS.values()].sort((a, b) => b.at - a.at);
+    $('pList').innerHTML = ps.length ? '' : '<p style="color:var(--muted);font-size:13px">' + (host ? 'Start a poll or an MCQ above.' : 'No poll yet. The host starts them.') + '</p>';
+    for (const x of ps) {
+      const box = document.createElement('div');
+      box.className = 'poll';
+      const myVote = x.votes.has(me()) ? x.votes.get(me()) : null;
+      const show = host || x.closed || myVote != null;
+      const counts = x.opts.map((_, i) => [...x.votes.values()].filter((v) => v === i).length);
+      const total = x.votes.size;
+      box.innerHTML = '<b>' + (x.right != null ? '🧠 MCQ: ' : '📊 ') + esc(x.q) + '</b>';
+      x.opts.forEach((o, i) => {
+        const b = document.createElement('button');
+        const pct = total ? Math.round(counts[i] * 100 / total) : 0;
+        b.className = 'opt' + (myVote === i ? ' mine' : '') + (x.closed && x.right === i ? ' right' : '');
+        b.innerHTML = (show ? '<div class="bar" style="width:' + pct + '%"></div>' : '') + '<span>' + 'ABCD'[i] + '. ' + esc(o)
+          + (show ? '  ·  ' + pct + '% (' + counts[i] + ')' : '') + (x.closed && x.right === i ? '  ✓' : '') + '</span>';
+        b.disabled = x.closed;
+        b.onclick = () => { x.votes.set(me(), i); send({ vote: { id: x.id, i } }); drawQa(); };
+        box.appendChild(b);
+      });
+      const s = document.createElement('small');
+      s.textContent = total + (total === 1 ? ' answer' : ' answers') + (x.closed ? ' · closed' : myVote != null ? ' · you can change your answer until the host closes it' : '');
+      box.appendChild(s);
+      if (host && !x.closed) {
+        const h = document.createElement('div');
+        h.className = 'host';
+        const c = document.createElement('button');
+        c.textContent = x.right != null ? 'Close and show the answer' : 'Close the poll';
+        c.onclick = () => { x.closed = true; send({ pclose: x.id }); drawQa(); };
+        h.appendChild(c);
+        box.appendChild(h);
+      }
+      $('pList').appendChild(box);
+    }
+  }
+
+  // ---------- speaker timer (10.61): the host starts it, everyone sees it count down ----------
+  let timerEnd = 0, timerTick = null;
+  function setTimer(left) {
+    timerEnd = left > 0 ? Date.now() + left * 1000 : 0;
+    clearInterval(timerTick);
+    const el = $('timer');
+    if (!timerEnd) { el.hidden = true; return; }
+    el.hidden = false;
+    const tick = () => {
+      const s = Math.round((timerEnd - Date.now()) / 1000);
+      if (s <= 0) { el.textContent = '⏱ Time up'; el.className = 'low up'; return; }
+      el.textContent = '⏱ ' + Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+      el.className = s <= 60 ? 'low' : '';
+    };
+    tick();
+    timerTick = setInterval(tick, 1000);
+  }
+  function startTimer(min) {
+    setTimer(min * 60);
+    send({ timer: { left: min * 60 } });
+    toast(min ? 'Speaker timer: ' + min + ' min' : 'Timer stopped');
+  }
+  const timerLeft = () => (timerEnd ? Math.max(0, Math.round((timerEnd - Date.now()) / 1000)) : 0);
+
+  // ---------- present a ward case (10.61): no name, no IP number ----------
+  let shownCase = null;
+  function myCases() {
+    try { if (window.MedSphereApp && window.MedSphereApp.cases) return JSON.parse(window.MedSphereApp.cases()); } catch (e) { }
+    try { if (window.opener && window.opener.MedSphereCases) return JSON.parse(window.opener.MedSphereCases()); } catch (e) { }
+    return null;
+  }
+  function drawCases() {
+    const list = myCases(), box = $('cList');
+    box.innerHTML = '';
+    if (!list) { box.innerHTML = '<p class="hint">Open MedSphere from the TVMCHMED app or website to present a case.</p>'; return; }
+    if (!list.length) { box.innerHTML = '<p class="hint">No in-patients in your unit right now.</p>'; return; }
+    if (shownCase && shownCase.by === me()) {
+      const stop = document.createElement('button');
+      stop.className = 'gold';
+      stop.textContent = 'Stop showing the case';
+      stop.onclick = () => { send({ caseoff: shownCase.id }); showCase(null); drawCases(); };
+      box.appendChild(stop);
+    }
+    for (const c of list) {
+      const b = document.createElement('button');
+      b.className = 'cs';
+      b.innerHTML = '<b>' + esc(c.label) + '</b>' + esc(c.dx || 'Diagnosis not entered') + (c.day ? ' · day ' + c.day : '');
+      b.onclick = () => {
+        const x = Object.assign({}, c, { id: rid(), by: me(), byName: P.n || '', ask: $('cAsk').value.trim() });
+        showCase(x);
+        send({ case: x });
+        $('cAsk').value = '';
+        $('qaBox').style.display = 'none';
+        toast('Everyone can see the case now');
+      };
+      box.appendChild(b);
+    }
+  }
+  function showCase(c) {
+    shownCase = c;
+    const el = $('case');
+    if (!c) { el.hidden = true; el.innerHTML = ''; return; }
+    el.hidden = false;
+    el.innerHTML = '<button class="x" title="Hide">✕</button><h4>🩺 Case: ' + esc(c.label) + (c.day ? ' · day ' + esc(c.day) : '') + '</h4>'
+      + '<div class="dx">' + esc(c.dx || 'Diagnosis not entered') + '</div>'
+      + (c.vitals ? '<div class="ln"><b>Vitals</b>  ' + esc(c.vitals) + '</div>' : '')
+      + (c.labs ? '<div class="ln"><b>Labs</b>  ' + esc(c.labs) + '</div>' : '')
+      + (c.ask ? '<div class="askq">❓ ' + esc(c.ask) + '</div>' : '')
+      + '<small>Shown by ' + esc(c.byName || 'a member') + ' · name and IP number hidden</small>';
+    el.querySelector('.x').onclick = () => { el.hidden = true; };
+  }
+
+  // ---------- waiting room (10.61) ----------
+  const waitingP = (p) => { try { return !!JSON.parse(p.metadata || '{}').lobby; } catch (e) { return false; } };
+  let admitted = false;
+  async function goLive() {
+    if (admitted) return;
+    admitted = true;
+    joinedAt = Date.now();
+    $('msg').style.display = 'none';
+    try { await room.localParticipant.setMicrophoneEnabled(true); } catch (e) { toast('Microphone not allowed'); }
+    try { await room.localParticipant.setCameraEnabled(true, { resolution: LK.VideoPresets.h360.resolution }); } catch (e) { toast('Camera not allowed'); }
+    for (const p of room.remoteParticipants.values()) for (const pub of p.trackPublications.values()) if (pub.track) attachAudio(pub.track);
+    draw();
+    try { room.startAudio(); } catch (e) { }
+    if (X()) X().live();
+  }
+
+  $('qa').onclick = () => { if (qaOpen()) $('qaBox').style.display = 'none'; else openQa(); };
+  $('qaClose').onclick = () => { $('qaBox').style.display = 'none'; };
+  $('tabQ').onclick = () => { qaTab = 'q'; drawQa(); };
+  $('tabP').onclick = () => { qaTab = 'p'; drawQa(); };
+  $('tabC').onclick = () => { qaTab = 'c'; drawQa(); };
+  $('qSend').onclick = () => {
+    const text = $('qText').value.trim();
+    if (!text) { toast('Type your question first'); return; }
+    const q = { id: rid(), text, by: $('qAnon').checked ? '' : (P.n || ''), at: Date.now() };
+    addQ(q);
+    send({ ask: q });
+    $('qText').value = '';
+    toast('Question sent');
+    drawQa();
+  };
+  $('pSend').onclick = () => {
+    const q = $('pQ').value.trim();
+    const opts = [...document.querySelectorAll('.pOpt')].map((i) => i.value.trim()).filter(Boolean);
+    if (!q || opts.length < 2) { toast('Type the question and at least two options'); return; }
+    let right = $('pRight').value;
+    if (right !== '' && Number(right) >= opts.length) { toast('The correct answer must be one of the options'); return; }
+    const x = { id: rid(), q, opts, right, at: Date.now() };
+    addPoll(x);
+    send({ poll: x });
+    $('pQ').value = '';
+    document.querySelectorAll('.pOpt').forEach((i) => { i.value = ''; });
+    $('pRight').value = '';
+    toast('Poll started');
+    drawQa();
+  };
+
+  // ---------- leaving ----------
+
+  function leave() {
+    if (ended) return;
+    if (X() && !leave.ready) {   // 11.63: finish the recording and offer the AI notes first
+      leave.ready = true;
+      Promise.resolve(X().beforeLeave()).catch(() => { }).then(leave);
+      return;
+    }
+    ended = true;
+    const minutes = joinedAt ? Math.max(1, Math.round((Date.now() - joinedAt) / 60000)) : 0;
+    try { if (room) room.disconnect(); } catch (e) { }
+    try { localStorage.setItem('medsphere_left', JSON.stringify({ room: P.r, minutes, at: Date.now() })); } catch (e) { }
+    if (guest) { message('Thank you for joining' + (minutes ? ' (' + minutes + ' min)' : '') + '. You can close this page now.'); return; }
+    if (window.MedSphereApp && window.MedSphereApp.left) { window.MedSphereApp.left(P.r || '', minutes); return; }
+    message('You left the meeting' + (minutes ? ' after ' + minutes + ' min' : '') + '.', 'Close', () => { window.close(); history.back(); });
+  }
+
+  // ---------- joining ----------
+
+  // ---------- 11.63: a guest expert's link (no account; the host lets them in) ----------
+  const guest = !!P.g;
+  function guestForm() {
+    let info = {};
+    try { info = JSON.parse(atob(P.g.split('.')[0].replace(/-/g, '+').replace(/_/g, '/'))); } catch (e) { }
+    message('You are invited to "' + (info.t || 'a MedSphere meeting') + '" of the Department of Medicine, Tirunelveli Medical College. Type your name to join. The host will let you in.');
+    const box = $('msg');
+    const inp = document.createElement('input');
+    inp.id = 'gName';
+    inp.maxLength = 60;
+    inp.placeholder = 'Your name, e.g. Dr. A. Kumar';
+    inp.value = info.n || '';
+    inp.style.cssText = 'width:min(340px,86vw);padding:12px 14px;border-radius:12px;border:1px solid #2a4590;background:#10245a;color:#fff;font-size:16px';
+    box.appendChild(inp);
+    const b = document.createElement('button');
+    b.textContent = 'Join as a guest';
+    box.appendChild(b);
+    b.onclick = async () => {
+      const name = inp.value.trim();
+      if (name.length < 3) { toast('Type your name first'); return; }
+      b.disabled = true;
+      $('msgText').textContent = 'Connecting securely…';
+      try {
+        const r = await fetch(P.f, { method: 'POST', headers: { apikey: P.p, Authorization: 'Bearer ' + P.p, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ action: 'guestjoin', g: P.g, name }) });
+        const j = await r.json();
+        if (j.error) { $('msgText').textContent = j.error; b.disabled = false; return; }
+        P.u = j.url; P.t = j.token; P.k = j.key; P.n = j.name; P.ti = j.title; P.r = j.room;
+        inp.remove(); b.remove();
+        join();
+      } catch (e) {
+        $('msgText').textContent = 'Could not reach MedSphere. Check the internet and try again.';
+        b.disabled = false;
+      }
+    };
+  }
+
+  async function join() {
+    if (guest && !P.t) {
+      if (LK && !LK.isE2EESupported()) { message('This browser cannot encrypt the meeting end to end. Please open the link in Chrome or Edge.'); return; }
+      guestForm();
+      return;
+    }
+    if (!LK || !P.u || !P.t || !P.k) {
+      message('This meeting link is not complete. Open MedSphere from the TVMCHMED app.');
+      return;
+    }
+    if (!LK.isE2EESupported()) {
+      // privacy first: no meeting without end-to-end encryption
+      message('This browser cannot encrypt the meeting end to end, so MedSphere will not join here. Use the TVMCHMED app, or Chrome or Edge on a computer.');
+      return;
+    }
+    watermark();
+    setInterval(watermark, 60000);
+    const keyProvider = new LK.ExternalE2EEKeyProvider();
+    await keyProvider.setKey(P.k);
+    room = new LK.Room({
+      adaptiveStream: true,
+      dynacast: true,
+      e2ee: { keyProvider, worker: new Worker('livekit-client.e2ee.worker.js') },
+    });
+    const E = LK.RoomEvent;
+    for (const ev of [E.ParticipantConnected, E.ParticipantDisconnected, E.TrackSubscribed, E.TrackUnsubscribed, E.TrackMuted, E.TrackUnmuted,
+      E.LocalTrackPublished, E.LocalTrackUnpublished, E.ActiveSpeakersChanged, E.ParticipantAttributesChanged, E.ParticipantNameChanged,
+      E.ParticipantMetadataChanged, E.ParticipantPermissionsChanged])
+      if (ev) room.on(ev, draw);
+    room.on(E.TrackSubscribed, (track, pub, p) => { attachAudio(track); if (X()) X().subscribed(track, pub, p); });
+    room.on(E.ParticipantConnected, (p) => { toast((p.name || 'Someone') + ' joined'); setTimeout(() => { syncTo(p.identity); if (X()) X().joined(p); }, 1500); });
+    room.on(E.DataReceived, (payload, participant) => {
+      try {
+        const d = JSON.parse(new TextDecoder().decode(payload));
+        if (X() && X().data(d, participant)) return;
+        if (d.react) float(d.react);
+        else onData(d, participant);
+      } catch (e) { }
+    });
+    room.on(E.EncryptionError, () => toast('Encryption check failed for one stream: it is hidden'));
+    room.on(E.Disconnected, () => { if (!ended && joinedAt) { toast('The meeting ended or you were removed'); leave(); } });
+    try {
+      await room.setE2EEEnabled(true);
+      await room.connect(P.u, P.t);
+    } catch (e) {
+      message('Could not join: ' + (e && e.message ? e.message : e) + '. Check the internet and try again.', 'Try again', () => location.reload());
+      return;
+    }
+    const perm = room.localParticipant.permissions;
+    if (perm && perm.canSubscribe === false) {
+      // waiting room: nothing is sent or received until a host lets this member in
+      message('You are in the waiting room. The host will let you in shortly.', 'Leave', leave);
+      room.on(E.ParticipantPermissionsChanged, (prev, p) => {
+        const lp = room.localParticipant;
+        if ((!p || p === lp) && lp.permissions && lp.permissions.canSubscribe) { toast('The host let you in'); goLive(); }
+      });
+      return;
+    }
+    goLive();
+  }
+
+  // ---------- the buttons ----------
+
+  $('mic').onclick = async () => { await room.localParticipant.setMicrophoneEnabled(!room.localParticipant.isMicrophoneEnabled); draw(); };
+  $('cam').onclick = async () => { await room.localParticipant.setCameraEnabled(!room.localParticipant.isCameraEnabled); draw(); };
+  if (!(navigator.mediaDevices && navigator.mediaDevices.getDisplayMedia)) $('share').style.display = 'none';
+  $('share').onclick = async () => {
+    try {
+      await room.localParticipant.setScreenShareEnabled(!room.localParticipant.isScreenShareEnabled, { audio: false });
+    } catch (e) {
+      toast('Screen sharing was not started');
+    }
+    draw();
+  };
+  $('hand').onclick = async () => {
+    handUp = !handUp;
+    try { await room.localParticipant.setAttributes({ hand: handUp ? '1' : '' }); } catch (e) { }
+    toast(handUp ? 'Hand raised: the host can see it' : 'Hand lowered');
+    draw();
+  };
+  const REACTS = ['👍', '❤️', '🙏', '💡', '✅'];
+  let ri = 0;
+  $('react').onclick = async () => {
+    const e = REACTS[ri++ % REACTS.length];
+    $('react').textContent = REACTS[ri % REACTS.length];
+    float(e);
+    try { await room.localParticipant.publishData(new TextEncoder().encode(JSON.stringify({ react: e })), { reliable: true }); } catch (x) { }
+  };
+  $('ppl').onclick = () => {
+    const box = $('people');
+    $('qaBox').style.display = 'none';
+    box.style.display = box.style.display === 'block' ? 'none' : 'block';
+    if (box.style.display === 'block') people();
+  };
+  $('leave').onclick = leave;
+  window.addEventListener('pagehide', () => { try { if (room && !ended) room.disconnect(); } catch (e) { } });
+  // no right-click "save video", no dragging the picture out
+  document.addEventListener('contextmenu', (e) => e.preventDefault());
+  document.addEventListener('dragstart', (e) => e.preventDefault());
+  window.MedSphere = { leave };
+  // 11.63: what MedSphere Plus needs from this page
+  window.MSCORE = { P, host, guest, $, toast, esc, rid, send, isHost, waitingP, draw, openQa, initials, message,
+    room: () => room, me, cases: myCases, shownCase: () => shownCase, polls: () => POLLS, questions: () => QS, joinedAt: () => joinedAt, leave };
+  join();
+})();
+
+/* TVMCHMED - Copyright (c) 2026 Dr. S. Rajkumar. All rights reserved. Proprietary. See LICENSE.txt. */
+/*
+ * MedSphere Plus (11.63, user: "make it all"): ten additions to the meeting page.
+ *  1 AI meeting notes (summary, decisions, who does what) saved to MedSphere and the day's Academics session
+ *  2 live captions in English and Tamil (each speaker's own phone makes their captions)
+ *  3 recording (voices only, host only, everyone sees it) with chapters such as History, Examination, Discussion
+ *  4 a shared whiteboard: draw together on an X-ray, ECG or CT picture
+ *  5 patient-linked case review: labs, vitals chart and images without the name or IP number
+ *  6 grand rounds mode: a stage for the presenter and the HOD, the raise-hand queue and a spotlight on the speaker
+ *  7 instant quiz with a live leaderboard; points go to the PG Arena
+ *  8 a guest expert link: one person, ends at a set time, waits until a host lets them in
+ *  9 breakout rooms by unit or in groups, then everyone back
+ * 10 low-network mode: voices and the shared screen only
+ * Everything new travels inside the meeting's end-to-end encrypted line and is locked once more with the room's key.
+ */
+'use strict';
+(function () {
+  const C = window.MSCORE;
+  if (!C) return;
+  const LK = window.LivekitClient;
+  const { P, $, toast, esc, rid } = C;
+  const host = C.host, guest = C.guest;
+  const room = () => C.room();
+  const myId = () => C.me();
+  const enc = new TextEncoder(), dec = new TextDecoder();
+
+  // ---------- the app behind the page (Android bridge, or the TVMCHMED website tab that opened this one) ----------
+  function bridge() {
+    if (window.MedSphereApp) return window.MedSphereApp;
+    try { if (window.opener && window.opener.MedSphereBridge) return window.opener.MedSphereBridge; } catch (e) { }
+    return null;
+  }
+  function app(name) {
+    const b = bridge();
+    if (!b || typeof b[name] !== 'function') return null;
+    try {
+      const args = Array.prototype.slice.call(arguments, 1);
+      return b[name].apply(b, args);
+    } catch (e) { return null; }
+  }
+  let AIINFO = null;
+  function ai() {
+    if (AIINFO) return AIINFO;
+    try { AIINFO = JSON.parse(app('aiInfo') || 'null'); } catch (e) { }
+    return AIINFO || {};
+  }
+
+  // ---------- locking new messages once more with the room key ----------
+  function b64(u8) {
+    let s = '';
+    for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
+    return btoa(s);
+  }
+  function unb64(s) {
+    const b = atob(s);
+    const u = new Uint8Array(b.length);
+    for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
+    return u;
+  }
+  let dkP = null;
+  function dkey() {
+    if (!dkP) dkP = crypto.subtle.digest('SHA-256', enc.encode('medsphere-plus|' + P.k))
+      .then((h) => crypto.subtle.importKey('raw', h, 'AES-GCM', false, ['encrypt', 'decrypt']));
+    return dkP;
+  }
+  async function sendX(obj, to) {
+    if (!room()) return;
+    try {
+      const iv = crypto.getRandomValues(new Uint8Array(12));
+      const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await dkey(), enc.encode(JSON.stringify(obj))));
+      const all = new Uint8Array(12 + ct.length);
+      all.set(iv);
+      all.set(ct, 12);
+      await C.send({ x: b64(all) }, to);
+    } catch (e) { }
+  }
+  async function openX(s) {
+    const u = unb64(s);
+    return JSON.parse(dec.decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.subarray(0, 12) }, await dkey(), u.subarray(12))));
+  }
+
+  // ---------- shared state ----------
+  const S = {
+    caps: false, capLang: 'said', speak: 'en', lines: [], interim: new Map(),
+    rec: null, chap: null, chapters: [], sess: rid(), notesSaved: false, notes: null,
+    gr: null, floor: '', handAt: {}, spot: null,
+    bo: null, visit: {}, low: false, poorSince: 0, seen: new Map(), cases: [], quizLog: [],
+  };
+  const remotes = () => (room() ? [...room().remoteParticipants.values()] : []);
+  const byId = (id) => (room() ? (id === myId() ? room().localParticipant : room().remoteParticipants.get(id)) : null);
+  const nameOf = (id) => { const p = byId(id); return p ? (p.name || p.identity) : (S.seen.get(id) || 'Someone'); };
+  const meta = (p) => { try { return JSON.parse((p && p.metadata) || '{}'); } catch (e) { return {}; } };
+  const isGuestP = (p) => !!meta(p).guest || String((p && p.identity) || '').startsWith('guest-');
+  const hostsNow = () => remotes().filter((p) => C.isHost(p)).map((p) => p.identity);
+  const unitOf = (p) => String(meta(p).unit || ((p && p.attributes) || {}).unit || '');
+  const fmt = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+
+  // ---------- small UI helpers ----------
+  function sheet(title, html) {
+    const sh = $('sheet');
+    sh.innerHTML = '<h3><span>' + title + '</span><button data-x title="Close">✕</button></h3>' + html;
+    sh.style.display = 'block';
+    $('more').style.display = 'none';
+    sh.querySelector('[data-x]').onclick = closeSheet;
+    return sh;
+  }
+  function closeSheet() { $('sheet').style.display = 'none'; $('sheet').innerHTML = ''; }
+  function on(el, sel, fn) { const x = el.querySelector(sel); if (x) x.onclick = fn; return x; }
+  function ask(title, text, yes, no) {
+    return new Promise((res) => {
+      const sh = sheet(title, '<p>' + text + '</p><div class="row2"><button class="btn gold" data-y>' + esc(yes) + '</button><button class="btn" data-n>' + esc(no || 'Cancel') + '</button></div>');
+      on(sh, '[data-y]', () => { closeSheet(); res(true); });
+      on(sh, '[data-n]', () => { closeSheet(); res(false); });
+      on(sh, '[data-x]', () => { closeSheet(); res(false); });
+    });
+  }
+
+  // ---------- AI (the member's own key, from the app's Settings) ----------
+  async function gemini(parts, json) {
+    const a = ai();
+    if (!a.gemini) throw new Error('Add a Gemini key in Settings → AI summaries first');
+    if (a.geminiBlock) throw new Error(a.geminiBlock);
+    const body = { contents: [{ role: 'user', parts }], generationConfig: { temperature: 0 } };
+    if (json) body.generationConfig.responseMimeType = 'application/json';
+    for (const m of ['gemini-flash-latest', 'gemini-2.5-flash']) {
+      const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + m + ':generateContent', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': a.gemini }, body: JSON.stringify(body) });
+      if (r.status === 404) continue;
+      const j = await r.json().catch(() => ({}));
+      if (r.status === 429) throw new Error("Gemini's free limit is used up for now");
+      if (!r.ok) throw new Error('Gemini: ' + ((j.error && j.error.message) || r.status));
+      const c = (j.candidates || [])[0];
+      const t = c && c.content && (c.content.parts || []).filter((x) => !x.thought).map((x) => x.text || '').join('');
+      if (!t) throw new Error('Gemini sent no text');
+      return t;
+    }
+    throw new Error('Gemini is not available');
+  }
+  async function aiText(system, user, json) {
+    const a = ai();
+    if (a.claude) {
+      const r = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-api-key': a.claude, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' },
+        body: JSON.stringify({ model: a.model || 'claude-opus-5-5', max_tokens: 3000, system, messages: [{ role: 'user', content: user }] }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error('Claude: ' + ((j.error && j.error.message) || r.status));
+      return (j.content || []).filter((c) => c.type === 'text').map((c) => c.text).join('');
+    }
+    if (a.gemini) return gemini([{ text: system + '\n\n' + user }], json);
+    throw new Error('Add a Claude or Gemini key in Settings → AI summaries first');
+  }
+  const aiReady = () => { const a = ai(); return !!(a.claude || (a.gemini && !a.geminiBlock)); };
+  function jsonOut(t) {
+    const s = String(t || '');
+    const i = s.indexOf('{'), j = s.lastIndexOf('}');
+    return JSON.parse(i >= 0 && j > i ? s.slice(i, j + 1) : s);
+  }
+
+  // ---------- 2. live captions ----------
+  function capEngine() {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const a = ai();
+    if (guest) return SR ? 'speech' : '';
+    if (!a.media) return '';
+    if (a.gemini && !a.geminiBlock) return 'gemini';
+    if (SR && !window.MedSphereApp) return 'speech';
+    return '';
+  }
+  function capWhy() {
+    const a = ai();
+    if (guest) return 'This browser cannot make captions. Use Chrome or Edge.';
+    if (!a.media) return a.mediaWhy || 'Allow "Photos and recordings to AI" in Privacy and phones first.';
+    if (a.gemini && a.geminiBlock) return a.geminiBlock;
+    return 'Add a free Gemini key in Settings → AI summaries, so your phone can turn your voice into captions.';
+  }
+  let capEng = '', capRec = null, capTimer = null, spoke = false, sr = null, busy = 0;
+  function micTrack() {
+    if (!room()) return null;
+    const pub = room().localParticipant.getTrackPublication(LK.Track.Source.Microphone);
+    return pub && !pub.isMuted && pub.track ? pub.track.mediaStreamTrack : null;
+  }
+  function pickMime() {
+    for (const t of ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus'])
+      if (window.MediaRecorder && MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t)) return t;
+    return '';
+  }
+  function capStart() {
+    capStop();
+    if (!S.caps || !room()) return;
+    capEng = capEngine();
+    if (capEng === 'gemini') chunkLoop();
+    else if (capEng === 'speech') startSR();
+  }
+  function capStop() {
+    clearTimeout(capTimer);
+    const r = capRec;
+    capRec = null;
+    if (r) { r.dropped = true; try { r.stop(); } catch (e) { } }
+    if (sr) { const x = sr; sr = null; x.onend = null; try { x.abort(); } catch (e) { } }
+  }
+  function chunkLoop() {
+    if (!S.caps || capEng !== 'gemini' || !window.MediaRecorder) return;
+    const tr = micTrack();
+    if (!tr) { capTimer = setTimeout(chunkLoop, 1500); return; }
+    const mime = pickMime();
+    let r;
+    try { r = new MediaRecorder(new MediaStream([tr]), mime ? { mimeType: mime, audioBitsPerSecond: 24000 } : undefined); } catch (e) { return; }
+    const parts = [];
+    spoke = !!room().localParticipant.isSpeaking;
+    const t0 = Date.now();
+    r.ondataavailable = (e) => { if (e.data && e.data.size) parts.push(e.data); };
+    r.onstop = () => {
+      if (r.dropped) return;
+      capRec = null;
+      if (spoke && parts.length && busy < 3) transcribe(new Blob(parts, { type: r.mimeType || mime || 'audio/webm' }), t0);
+      chunkLoop();
+    };
+    capRec = r;
+    r.start();
+    capTimer = setTimeout(() => { try { r.stop(); } catch (e) { } }, 7000);
+  }
+  async function toWav(bytes) {
+    const ctx = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 16000, 16000);
+    const buf = await ctx.decodeAudioData(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength));
+    const n = Math.ceil(buf.duration * 16000);
+    const off = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, Math.max(1, n), 16000);
+    const src = off.createBufferSource();
+    src.buffer = buf;
+    src.connect(off.destination);
+    src.start();
+    const pcm = (await off.startRendering()).getChannelData(0);
+    const out = new DataView(new ArrayBuffer(44 + pcm.length * 2));
+    const w = (o, s) => { for (let i = 0; i < s.length; i++) out.setUint8(o + i, s.charCodeAt(i)); };
+    w(0, 'RIFF'); out.setUint32(4, 36 + pcm.length * 2, true); w(8, 'WAVE'); w(12, 'fmt ');
+    out.setUint32(16, 16, true); out.setUint16(20, 1, true); out.setUint16(22, 1, true); out.setUint32(24, 16000, true);
+    out.setUint32(28, 32000, true); out.setUint16(32, 2, true); out.setUint16(34, 16, true); w(36, 'data'); out.setUint32(40, pcm.length * 2, true);
+    for (let i = 0; i < pcm.length; i++) out.setInt16(44 + i * 2, Math.max(-1, Math.min(1, pcm[i])) * 0x7fff, true);
+    return new Uint8Array(out.buffer);
+  }
+  const CAP_PROMPT = 'This is a 7-second clip of one doctor speaking in a medical meeting at a Tamil Nadu government hospital. '
+    + 'The speech may be English, Tamil, or both mixed. Return JSON only: {"said": the exact words in the language and script spoken, '
+    + '"en": the same in English, "ta": the same in Tamil script}. Keep medical terms and drug names as they are. If there is no clear speech, return {"said":"","en":"","ta":""}.';
+  async function transcribe(blob, t0) {
+    busy++;
+    try {
+      const wav = await toWav(new Uint8Array(await blob.arrayBuffer()));
+      const j = jsonOut(await gemini([{ text: CAP_PROMPT }, { inline_data: { mime_type: 'audio/wav', data: b64(wav) } }], true));
+      const said = String(j.said || '').trim();
+      if (!said || said.length < 2) return;
+      addLine({ id: rid(), by: myId(), name: P.n || 'Me', said, en: String(j.en || ''), ta: String(j.ta || ''), at: t0 }, true);
+    } catch (e) {
+      if (!transcribe.warned) { transcribe.warned = true; toast('Captions: ' + (e.message || e)); }
+    } finally { busy--; }
+  }
+  function startSR() {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR || !S.caps || sr || !micTrack()) return;
+    const x = new SR();
+    sr = x;
+    x.lang = S.speak === 'ta' ? 'ta-IN' : 'en-IN';
+    x.continuous = true;
+    x.interimResults = true;
+    x.onresult = (ev) => {
+      for (let i = ev.resultIndex; i < ev.results.length; i++) {
+        const r = ev.results[i];
+        const t = String(r[0].transcript || '').trim();
+        if (!t) continue;
+        if (r.isFinal) {
+          const line = { id: rid(), by: myId(), name: P.n || 'Me', said: t, en: S.speak === 'en' ? t : '', ta: S.speak === 'ta' ? t : '', at: Date.now() };
+          addLine(line, true);
+          translate(line);
+        } else if (Date.now() - (startSR.last || 0) > 700) {
+          startSR.last = Date.now();
+          sendX({ capi: { by: myId(), name: P.n || '', t } });
+          S.interim.set(myId(), { name: P.n || 'Me', t, at: Date.now() });
+          showCaps();
+        }
+      }
+    };
+    x.onerror = (e) => { if (e.error === 'not-allowed' || e.error === 'service-not-allowed') { capEng = ''; toast('Captions are not allowed in this browser'); } };
+    x.onend = () => { if (sr === x) { sr = null; if (S.caps && capEng === 'speech') setTimeout(startSR, 400); } };
+    try { x.start(); } catch (e) { sr = null; }
+  }
+  async function translate(line) {
+    if (guest || !aiReady()) return;
+    try {
+      const want = line.en ? 'Tamil (Tamil script)' : 'English';
+      const t = (await aiText('Translate this line from a medical meeting into ' + want + '. Keep medical terms and drug names. Reply with the translation only.', line.said, false)).trim();
+      if (!t) return;
+      const fix = { id: line.id, en: line.en || t, ta: line.ta || t };
+      applyFix(fix);
+      sendX({ capfix: fix });
+    } catch (e) { }
+  }
+  function applyFix(f) {
+    const l = S.lines.find((x) => x.id === f.id);
+    if (l) { if (f.en) l.en = f.en; if (f.ta) l.ta = f.ta; showCaps(); }
+  }
+  function addLine(l, mine) {
+    if (!l || !l.id || S.lines.some((x) => x.id === l.id)) return;
+    l.shown = Date.now();
+    l.g = mine ? groupOf(myId()) : l.g;
+    S.lines.push(l);
+    if (S.lines.length > 4000) S.lines.splice(0, 500);
+    S.interim.delete(l.by);
+    if (mine) sendX({ cap: Object.assign({}, l, { shown: undefined }) });
+    showCaps();
+  }
+  function capText(l) { return S.capLang === 'en' ? (l.en || l.said) : S.capLang === 'ta' ? (l.ta || l.said) : l.said; }
+  function showCaps() {
+    const box = $('caps');
+    if (!S.caps || S.capLang === 'off') { box.innerHTML = ''; return; }
+    const now = Date.now();
+    const rows = S.lines.filter((l) => now - l.shown < 10000 && sameGroup(l.by)).slice(-2).map((l) => ({ n: l.name, t: capText(l) }));
+    for (const [id, x] of S.interim) if (now - x.at < 4000 && sameGroup(id)) rows.push({ n: x.name, t: x.t + '…' });
+    box.innerHTML = rows.slice(-3).map((r, i, a) => '<div' + (i < a.length - 1 ? ' class="old"' : '') + '><b>' + esc(r.n) + '</b>' + esc(r.t) + '</div>').join('');
+  }
+  function setCaps(onOff, quiet) {
+    S.caps = !!onOff;
+    if (S.caps) capStart(); else { capStop(); $('caps').innerHTML = ''; }
+    if (!quiet) toast(S.caps ? '💬 Live captions are on' : 'Live captions are off');
+    if (S.caps && !quiet && !capEngine()) toast('Your own voice will not be captioned: ' + capWhy());
+    badges();
+  }
+
+  // ---------- 3. recording with chapters (host only; everyone sees it) ----------
+  let REC = null;
+  async function recStart() {
+    if (!host || REC) return;
+    if (ai().recOff) { toast('The admin has turned off MedSphere recording'); return; }
+    if (!window.MediaRecorder || !(window.AudioContext || window.webkitAudioContext)) { toast('This phone cannot record here'); return; }
+    if (!bridge()) { toast('Open MedSphere from the TVMCHMED app to record'); return; }
+    const ok = await ask('🔴 Record this meeting?', 'Everyone will see <b>Recording</b> on their screen. Only the voices are kept, not the video. '
+      + 'The recording is locked like every TVMCHMED file, kept for 30 days, and only members of this room can play it from MedSphere → Notes and recordings.', 'Start recording');
+    if (!ok) return;
+    const mime = pickMime();
+    const id = app('recStart', JSON.stringify({ sess: S.sess, room: P.r || '', title: P.ti || '', mime: (mime || 'audio/webm').split(';')[0] }));
+    if (!id) { toast('Could not start the recording'); return; }
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const dest = ctx.createMediaStreamDestination();
+    REC = { id, ctx, dest, srcs: new Set(), t0: Date.now(), chain: Promise.resolve(), mr: null };
+    const mp = room().localParticipant.getTrackPublication(LK.Track.Source.Microphone);
+    recAdd(mp && mp.track ? mp.track.mediaStreamTrack : null);
+    for (const p of remotes()) for (const pub of p.trackPublications.values()) if (pub.kind === 'audio' && pub.track) recAdd(pub.track.mediaStreamTrack);
+    let mr;
+    try { mr = new MediaRecorder(dest.stream, mime ? { mimeType: mime, audioBitsPerSecond: 32000 } : undefined); } catch (e) { toast('This phone cannot record here'); REC = null; return; }
+    const R = REC;
+    R.mr = mr;
+    mr.ondataavailable = (e) => {
+      if (!e.data || !e.data.size) return;
+      const d = e.data;
+      R.chain = R.chain.then(() => d.arrayBuffer()).then((ab) => { app('recPart', id, b64(new Uint8Array(ab))); });
+    };
+    mr.start(10000);
+    S.rec = { by: myId(), name: P.n || '', at: Date.now() };
+    S.chapters = [{ name: 'Start', t: 0 }];
+    sendX({ rec: S.rec });
+    toast('🔴 Recording started');
+    badges();
+  }
+  function recAdd(track) {
+    if (!REC || !track || REC.srcs.has(track.id)) return;
+    try {
+      REC.ctx.createMediaStreamSource(new MediaStream([track])).connect(REC.dest);
+      REC.srcs.add(track.id);
+    } catch (e) { }
+  }
+  async function recStop() {
+    const r = REC;
+    if (!r) return;
+    REC = null;
+    await new Promise((res) => { r.mr.onstop = res; try { r.mr.stop(); } catch (e) { res(); } setTimeout(res, 3000); });
+    await r.chain.catch(() => { });
+    const secs = Math.round((Date.now() - r.t0) / 1000);
+    const msg = app('recEnd', r.id, JSON.stringify({ sess: S.sess, secs, chapters: S.chapters }));
+    try { r.ctx.close(); } catch (e) { }
+    S.rec = null;
+    sendX({ rec: null });
+    toast(msg || 'Recording saved (' + fmt(secs) + ')');
+    badges();
+  }
+  const chaps = () => S.chapters.filter((c) => c.name !== 'Start');
+  const recSecs = () => (S.rec ? Math.round((Date.now() - S.rec.at) / 1000) : 0);
+  const CHAPTERS = ['History', 'Examination', 'Investigations', 'Differential diagnosis', 'Management', 'Discussion', 'Questions'];
+  function chapter(name) {
+    const c = { name, t: recSecs(), at: Date.now() };
+    S.chap = c;
+    S.chapters.push(c);
+    sendX({ chap: c });
+    toast('📑 Chapter: ' + name);
+    badges();
+  }
+
+  // ---------- 1. AI meeting notes ----------
+  const NOTES_SYS = 'You write the minutes of a meeting of the Department of General Medicine, Tirunelveli Medical College Hospital, India '
+    + '(unit case discussions, grand rounds, journal clubs, seminars, department meetings). Use only what is in the record below: never invent '
+    + 'facts, names, doses or results. The transcript may mix Tamil and English: write the notes in clear English. Patients are referred to without names. '
+    + 'Return JSON only: {"summary": "a plain paragraph of 100 to 250 words", "decisions": ["each decision taken"], '
+    + '"actions": [{"who": "person or team", "what": "the task", "when": "deadline if said, else empty"}], "points": ["key teaching points"]}.';
+  function record() {
+    const lines = [];
+    const start = C.joinedAt() || Date.now();
+    lines.push('Meeting: ' + (P.ti || 'MedSphere meeting') + ' · ' + new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' }));
+    lines.push('People present: ' + [...new Set([P.n || 'Host', ...S.seen.values()])].join(', '));
+    if (chaps().length) lines.push('Chapters: ' + S.chapters.filter((c) => c.name !== 'Start').map((c) => c.name + ' (' + fmt(c.t) + ')').join(', '));
+    for (const c of S.cases) lines.push('Case shown: ' + c.label + ' · ' + (c.dx || '') + (c.ask ? ' · question: ' + c.ask : ''));
+    const qs = [...C.questions().values()];
+    if (qs.length) { lines.push('\nQuestions asked:'); for (const q of qs) lines.push('- ' + q.text + ' (' + q.ups.size + ' votes' + (q.done ? ', answered' : '') + ')'); }
+    const ps = [...C.polls().values()];
+    if (ps.length) {
+      lines.push('\nPolls:');
+      for (const x of ps) {
+        const counts = x.opts.map((_, i) => [...x.votes.values()].filter((v) => v === i).length);
+        lines.push('- ' + x.q + ': ' + x.opts.map((o, i) => o + ' ' + counts[i]).join(', ') + (x.right != null ? ' (right answer: ' + x.opts[x.right] + ')' : ''));
+      }
+    }
+    for (const q of S.quizLog) lines.push('Quiz "' + q.title + '": ' + q.n + ' questions; top: ' + q.top);
+    if (S.lines.length) {
+      lines.push('\nTranscript:');
+      let t = '';
+      for (const l of S.lines) {
+        const m = Math.max(0, Math.round((l.at - start) / 60000));
+        t += '[' + m + ' min] ' + l.name + ': ' + (l.en || l.said) + '\n';
+      }
+      if (t.length > 60000) t = t.slice(0, 20000) + '\n[…]\n' + t.slice(-38000);
+      lines.push(t);
+    }
+    return lines.join('\n');
+  }
+  async function makeNotes() {
+    if (!host) return;
+    if (!bridge()) { toast('Open MedSphere from the TVMCHMED app to save notes'); return; }
+    if (!aiReady()) { toast('Add a Claude or Gemini key in Settings → AI summaries first'); return; }
+    const raw = record();
+    if (!S.lines.length && !C.questions().size && !C.polls().size && !S.cases.length && !chaps().length)
+      if (!(await ask('📝 Notes from very little', 'Live captions were off, so there is no transcript. The notes will only use the chapters, questions, polls and cases. Turn on captions next time for full notes.', 'Write them anyway'))) return;
+    sheet('📝 AI meeting notes', '<p>Writing the notes… names of ward patients are taken out first.</p>');
+    try {
+      const masked = app('mask', raw) || raw;
+      const j = jsonOut(await aiText(NOTES_SYS, masked, true));
+      S.notes = { summary: String(j.summary || ''), decisions: (j.decisions || []).map(String), actions: (j.actions || []).map((a) => ({ who: String(a.who || ''), what: String(a.what || ''), when: String(a.when || '') })),
+        points: (j.points || []).map(String), transcript: masked.slice(0, 80000) };
+      showNotes();
+    } catch (e) {
+      sheet('📝 AI meeting notes', '<p>Could not write the notes: ' + esc(e.message || e) + '</p><button class="btn" data-again>Try again</button>');
+      on($('sheet'), '[data-again]', makeNotes);
+    }
+  }
+  function notesText(n) {
+    let t = '📝 ' + (P.ti || 'MedSphere meeting') + ' · ' + new Date().toLocaleDateString('en-IN') + '\n\n' + n.summary + '\n';
+    if (n.decisions.length) t += '\nDecisions:\n' + n.decisions.map((d) => '• ' + d).join('\n') + '\n';
+    if (n.actions.length) t += '\nWho does what:\n' + n.actions.map((a) => '• ' + (a.who ? a.who + ': ' : '') + a.what + (a.when ? ' (' + a.when + ')' : '')).join('\n') + '\n';
+    if (n.points.length) t += '\nTeaching points:\n' + n.points.map((d) => '• ' + d).join('\n') + '\n';
+    return t;
+  }
+  function showNotes() {
+    const n = S.notes;
+    const li = (a) => a.length ? '<ul>' + a.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '<p>None.</p>';
+    const sh = sheet('📝 AI meeting notes', '<p>Check and edit, then save. Saved notes go to MedSphere → Notes and recordings, and to the day\'s Academics session when there is one.</p>'
+      + '<div class="card2"><b>Summary</b><textarea id="nSum" rows="7">' + esc(n.summary) + '</textarea></div>'
+      + '<div class="card2"><b>Decisions</b>' + li(n.decisions) + '</div>'
+      + '<div class="card2"><b>Who does what</b>' + li(n.actions.map((a) => (a.who ? a.who + ': ' : '') + a.what + (a.when ? ' (' + a.when + ')' : ''))) + '</div>'
+      + '<div class="card2"><b>Teaching points</b>' + li(n.points) + '</div>'
+      + '<div class="row2"><button class="btn gold" data-save>' + (S.notesSaved ? 'Saved ✓ (save again)' : 'Save the notes') + '</button><button class="btn cyan" data-share>Share on WhatsApp</button><button class="btn" data-again>Write again</button></div>');
+    const sync = () => { n.summary = $('nSum').value.trim(); };
+    on(sh, '[data-save]', () => {
+      sync();
+      const r = app('saveNotes', JSON.stringify({ sess: S.sess, room: P.r || '', title: P.ti || '', summary: n.summary, decisions: n.decisions, actions: n.actions,
+        points: n.points, chapters: S.chapters, people: [...new Set([P.n || '', ...S.seen.values()])].filter(Boolean), transcript: n.transcript,
+        minutes: C.joinedAt() ? Math.round((Date.now() - C.joinedAt()) / 60000) : 0 }));
+      S.notesSaved = true;
+      toast(r || 'Notes saved');
+      showNotes();
+    });
+    on(sh, '[data-share]', () => { sync(); share(notesText(n)); });
+    on(sh, '[data-again]', makeNotes);
+  }
+  function share(text) {
+    if (app('share', text) != null) return;
+    if (navigator.share) { navigator.share({ text }).catch(() => { }); return; }
+    try { navigator.clipboard.writeText(text); toast('Copied: paste it in WhatsApp'); } catch (e) { toast('Could not share'); }
+  }
+
+  // ---------- 4. shared whiteboard ----------
+  const B = { id: '', owner: '', ownerName: '', img: null, strokes: [], prep: false, covers: [], parts: null, color: '#ef4444', hl: false, cover: false };
+  const COLORS = ['#ef4444', '#facc15', '#22d3ee', '#4ade80', '#ffffff', '#111827'];
+  function boardOpen(img, prep, id, owner, ownerName) {
+    B.id = id || rid();
+    B.owner = owner || myId();
+    B.ownerName = ownerName || P.n || '';
+    B.img = img;
+    B.strokes = [];
+    B.covers = [];
+    B.prep = !!prep;
+    $('board').style.display = 'block';
+    $('screen').style.display = 'none';
+    boardBar();
+    setTimeout(drawBoard, 30);
+  }
+  function boardClose(quiet) {
+    if (!B.id) return;
+    B.id = '';
+    B.img = null;
+    $('board').style.display = 'none';
+    C.draw();
+    if (!quiet) toast('The whiteboard is closed');
+  }
+  const canControl = () => B.owner === myId() || host;
+  function boardBar() {
+    const bar = $('boardBar');
+    let h = '';
+    if (B.prep) h += '<span class="who">Only you see this. ⬛ Cover any name, IP number or face, then show it.</span>';
+    else h += '<span class="who">✏️ ' + esc(B.ownerName || 'Board') + '</span>';
+    for (const c of COLORS) h += '<button data-c="' + c + '" style="background:' + c + '" class="' + (B.color === c && !B.cover ? 'sel' : '') + '"></button>';
+    h += '<button data-hl class="' + (B.hl ? 'sel' : '') + '" title="Highlighter">🖍️</button><button data-undo title="Undo my last line">↶</button>';
+    if (B.prep) h += '<button data-cover class="wide ' + (B.cover ? 'sel' : '') + '">⬛ Cover</button>';
+    if (canControl() && !B.prep) h += '<button data-clear class="wide">Clear</button><button data-close class="wide">Close</button>';
+    bar.innerHTML = h;
+    bar.querySelectorAll('[data-c]').forEach((b) => { b.onclick = () => { B.color = b.dataset.c; B.cover = false; boardBar(); }; });
+    on(bar, '[data-hl]', () => { B.hl = !B.hl; boardBar(); });
+    on(bar, '[data-cover]', () => { B.cover = !B.cover; boardBar(); });
+    on(bar, '[data-undo]', () => {
+      if (B.prep && B.covers.length && B.cover) { B.covers.pop(); drawBoard(); return; }
+      for (let i = B.strokes.length - 1; i >= 0; i--) if (B.strokes[i].by === myId()) { const s = B.strokes.splice(i, 1)[0]; if (!B.prep) sendX({ wbu: { b: B.id, s: s.id } }); break; }
+      drawBoard();
+    });
+    on(bar, '[data-clear]', () => { B.strokes = []; sendX({ wbc: B.id }); drawBoard(); });
+    on(bar, '[data-close]', () => { sendX({ wboff: B.id }); boardClose(); });
+    let prep = $('boardPrep');
+    if (prep) prep.remove();
+    if (B.prep) {
+      prep = document.createElement('div');
+      prep.id = 'boardPrep';
+      prep.innerHTML = '<button class="btn gold" data-show>Show everyone</button><button class="btn" data-cancel>Cancel</button>';
+      $('board').appendChild(prep);
+      on(prep, '[data-show]', boardShare);
+      on(prep, '[data-cancel]', () => boardClose(true));
+    }
+  }
+  function boardRect(cv) {
+    const W = cv.width, H = cv.height;
+    const iw = B.img ? B.img.width : 1600, ih = B.img ? B.img.height : 900;
+    const k = Math.min(W / iw, H / ih);
+    const w = iw * k, h = ih * k;
+    return { x: (W - w) / 2, y: (H - h) / 2, w, h };
+  }
+  function drawBoard() {
+    if (!B.id) return;
+    const cv = $('boardC');
+    const box = $('board');
+    const dpr = window.devicePixelRatio || 1;
+    const W = Math.max(1, Math.round(box.clientWidth * dpr)), H = Math.max(1, Math.round(box.clientHeight * dpr));
+    if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
+    const g = cv.getContext('2d');
+    g.fillStyle = '#111';
+    g.fillRect(0, 0, W, H);
+    const r = boardRect(cv);
+    if (B.img) g.drawImage(B.img, r.x, r.y, r.w, r.h);
+    else { g.fillStyle = '#fff'; g.fillRect(r.x, r.y, r.w, r.h); }
+    g.fillStyle = '#000';
+    for (const c of B.covers) g.fillRect(r.x + c[0] * r.w, r.y + c[1] * r.h, c[2] * r.w, c[3] * r.h);
+    g.lineCap = 'round';
+    g.lineJoin = 'round';
+    for (const s of B.strokes) {
+      if (!s.p.length) continue;
+      g.strokeStyle = s.c;
+      g.globalAlpha = s.hl ? 0.35 : 1;
+      g.lineWidth = (s.hl ? 18 : 4) * dpr * Math.max(0.6, r.w / 900);
+      g.beginPath();
+      s.p.forEach((pt, i) => { const x = r.x + pt[0] * r.w, y = r.y + pt[1] * r.h; if (i) g.lineTo(x, y); else g.moveTo(x, y); });
+      if (s.p.length === 1) g.lineTo(r.x + s.p[0][0] * r.w + 0.1, r.y + s.p[0][1] * r.h);
+      g.stroke();
+    }
+    g.globalAlpha = 1;
+  }
+  (function boardInput() {
+    const cv = $('boardC');
+    let cur = null, coverStart = null, pending = [];
+    const pos = (e) => {
+      const r = boardRect(cv);
+      const b = cv.getBoundingClientRect();
+      const dpr = cv.width / Math.max(1, b.width);
+      const x = ((e.clientX - b.left) * dpr - r.x) / r.w, y = ((e.clientY - b.top) * dpr - r.y) / r.h;
+      return [Math.max(0, Math.min(1, Math.round(x * 1000) / 1000)), Math.max(0, Math.min(1, Math.round(y * 1000) / 1000))];
+    };
+    const flush = () => {
+      if (!cur || !pending.length || B.prep) { pending = []; return; }
+      sendX({ wbp: { b: B.id, s: cur.id, c: cur.c, hl: cur.hl ? 1 : 0, p: pending } });
+      pending = [];
+    };
+    cv.addEventListener('pointerdown', (e) => {
+      if (!B.id) return;
+      cv.setPointerCapture(e.pointerId);
+      const p = pos(e);
+      if (B.prep && B.cover) { coverStart = p; return; }
+      cur = { id: rid(), by: myId(), c: B.color, hl: B.hl, p: [p] };
+      B.strokes.push(cur);
+      pending = [p];
+      drawBoard();
+    });
+    cv.addEventListener('pointermove', (e) => {
+      if (coverStart) {
+        const p = pos(e);
+        drawBoard();
+        const r = boardRect(cv), g = cv.getContext('2d');
+        g.strokeStyle = '#facc15';
+        g.lineWidth = 2;
+        g.strokeRect(r.x + Math.min(p[0], coverStart[0]) * r.w, r.y + Math.min(p[1], coverStart[1]) * r.h, Math.abs(p[0] - coverStart[0]) * r.w, Math.abs(p[1] - coverStart[1]) * r.h);
+        return;
+      }
+      if (!cur) return;
+      const p = pos(e);
+      cur.p.push(p);
+      pending.push(p);
+      drawBoard();
+      if (!flush.t) flush.t = setTimeout(() => { flush.t = 0; flush(); }, 70);
+    });
+    const end = (e) => {
+      if (coverStart) {
+        const p = pos(e);
+        const c = [Math.min(p[0], coverStart[0]), Math.min(p[1], coverStart[1]), Math.abs(p[0] - coverStart[0]), Math.abs(p[1] - coverStart[1])];
+        if (c[2] > 0.01 && c[3] > 0.01) B.covers.push(c);
+        coverStart = null;
+        drawBoard();
+        return;
+      }
+      if (!cur) return;
+      clearTimeout(flush.t);
+      flush.t = 0;
+      flush();
+      cur = null;
+    };
+    cv.addEventListener('pointerup', end);
+    cv.addEventListener('pointercancel', end);
+    window.addEventListener('resize', () => setTimeout(drawBoard, 50));
+  })();
+  /** The picture with its covers burnt in, as a JPEG of at most 1280 px. */
+  function boardJpeg() {
+    if (!B.img) return '';
+    const k = Math.min(1, 1280 / Math.max(B.img.width, B.img.height));
+    const w = Math.round(B.img.width * k), h = Math.round(B.img.height * k);
+    const c = document.createElement('canvas');
+    c.width = w;
+    c.height = h;
+    const g = c.getContext('2d');
+    g.drawImage(B.img, 0, 0, w, h);
+    g.fillStyle = '#000';
+    for (const r of B.covers) g.fillRect(r[0] * w, r[1] * h, r[2] * w, r[3] * h);
+    return c.toDataURL('image/jpeg', 0.82).split(',')[1];
+  }
+  async function boardShare() {
+    const data = boardJpeg();
+    if (B.img && data) {
+      const img = await loadImg('data:image/jpeg;base64,' + data);
+      B.img = img;
+      B.data = data;
+    } else B.data = '';
+    B.covers = [];
+    B.prep = false;
+    const mine = B.strokes.filter((s) => s.by === myId());
+    boardBar();
+    drawBoard();
+    await boardSend();
+    for (const s of mine) sendX({ wbp: { b: B.id, s: s.id, c: s.c, hl: s.hl ? 1 : 0, p: s.p } });
+    toast('Everyone can see the whiteboard now');
+  }
+  async function boardSend(to) {
+    const data = B.data || '';
+    const N = 9000, n = Math.ceil(data.length / N);
+    await sendX({ wbs: { b: B.id, owner: B.owner, name: B.ownerName, n, blank: !data } }, to);
+    for (let i = 0; i < n; i++) await sendX({ wbi: { b: B.id, i, d: data.slice(i * N, (i + 1) * N) } }, to);
+  }
+  function loadImg(src) {
+    return new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; });
+  }
+  function onBoard(o, p) {
+    if (o.wbs) {
+      const s = o.wbs;
+      if (s.blank) { boardOpen(null, false, s.b, s.owner, s.name); B.data = ''; toast('✏️ ' + (s.name || 'Someone') + ' opened a whiteboard'); return; }
+      B.parts = { b: s.b, n: s.n, got: new Array(s.n), owner: s.owner, name: s.name };
+      return;
+    }
+    if (o.wbi && B.parts && B.parts.b === o.wbi.b) {
+      B.parts.got[o.wbi.i] = o.wbi.d;
+      if (B.parts.got.filter((x) => x != null).length === B.parts.n) {
+        const pr = B.parts;
+        B.parts = null;
+        const data = pr.got.join('');
+        loadImg('data:image/jpeg;base64,' + data).then((img) => {
+          boardOpen(img, false, pr.b, pr.owner, pr.name);
+          B.data = data;
+          toast('✏️ ' + (pr.name || 'Someone') + ' put a picture on the whiteboard: draw on it');
+        }).catch(() => { });
+      }
+      return;
+    }
+    if (o.wbp && o.wbp.b === B.id) {
+      let s = B.strokes.find((x) => x.id === o.wbp.s);
+      if (!s) { s = { id: o.wbp.s, by: p ? p.identity : '', c: o.wbp.c, hl: !!o.wbp.hl, p: [] }; B.strokes.push(s); }
+      for (const pt of o.wbp.p || []) s.p.push(pt);
+      drawBoard();
+    }
+    if (o.wbu && o.wbu.b === B.id) { B.strokes = B.strokes.filter((x) => x.id !== o.wbu.s); drawBoard(); }
+    if (o.wbc === B.id) { B.strokes = []; drawBoard(); }
+    if (o.wboff && o.wboff === B.id) boardClose();
+  }
+  function pickPicture() {
+    const inp = document.createElement('input');
+    inp.type = 'file';
+    inp.accept = 'image/*';
+    inp.onchange = () => {
+      const f = inp.files && inp.files[0];
+      if (!f) return;
+      const url = URL.createObjectURL(f);
+      loadImg(url).then((img) => { boardOpen(img, true); }).catch(() => toast('Could not open that picture'));
+    };
+    inp.click();
+  }
+  function snapScreen() {
+    const v = $('screen').querySelector('video');
+    if (!v || !v.videoWidth) { toast('Nobody is sharing a screen just now'); return; }
+    const c = document.createElement('canvas');
+    c.width = v.videoWidth;
+    c.height = v.videoHeight;
+    c.getContext('2d').drawImage(v, 0, 0);
+    loadImg(c.toDataURL('image/jpeg', 0.85)).then((img) => boardOpen(img, true));
+  }
+  function boardMenu() {
+    const sh = sheet('✏️ Whiteboard', '<p>Draw together on a picture. A picture first opens only for you, so you can cover any name, IP number or face before everyone sees it.</p>'
+      + '<div class="row2"><button class="btn gold" data-up>📷 A picture (X-ray, ECG, CT)</button><button class="btn" data-snap>🖥️ The shared screen</button><button class="btn" data-blank>⬜ A blank board</button></div>'
+      + (B.id && canControl() ? '<div class="row2"><button class="btn red" data-off>Close the whiteboard</button></div>' : ''));
+    on(sh, '[data-up]', () => { closeSheet(); pickPicture(); });
+    on(sh, '[data-snap]', () => { closeSheet(); snapScreen(); });
+    on(sh, '[data-blank]', () => { closeSheet(); boardOpen(null, false); B.data = ''; boardSend(); toast('Everyone can see the whiteboard now'); });
+    on(sh, '[data-off]', () => { closeSheet(); sendX({ wboff: B.id }); boardClose(); });
+  }
+
+  // ---------- 5. patient-linked case review (labs, vitals chart, images; never the name or IP number) ----------
+  new MutationObserver(() => enhanceCase()).observe($('case'), { childList: true });
+  function enhanceCase() {
+    const el = $('case');
+    const c = C.shownCase();
+    if (!c || el.hidden || el.querySelector('.mini')) return;
+    if (!S.cases.some((x) => x.id === c.id)) S.cases.push({ id: c.id, label: c.label, dx: c.dx, ask: c.ask });
+    const labs = c.labsList || [], trend = c.trend || [], studies = c.studies || [];
+    if (!labs.length && !trend.length && !studies.length) return;
+    const tabs = document.createElement('div');
+    tabs.className = 'mini';
+    const pane = document.createElement('div');
+    const T = [['s', 'Summary']];
+    if (labs.length) T.push(['l', '🧪 Labs (' + labs.length + ')']);
+    if (trend.length > 1) T.push(['v', '📈 Vitals chart']);
+    if (studies.length) T.push(['i', '🩻 Images (' + studies.length + ')']);
+    const sel = (k) => {
+      tabs.querySelectorAll('.tab').forEach((b) => b.classList.toggle('sel', b.dataset.k === k));
+      pane.innerHTML = k === 'l' ? labTable(labs) : k === 'v' ? vitalsChart(trend) : k === 'i' ? studyList(c) : '';
+      if (k === 'i') pane.querySelectorAll('[data-f]').forEach((b) => { b.onclick = () => caseImage(c, b.dataset.f); });
+    };
+    for (const [k, n] of T) {
+      const b = document.createElement('button');
+      b.className = 'tab';
+      b.dataset.k = k;
+      b.textContent = n;
+      b.onclick = () => sel(k);
+      tabs.appendChild(b);
+    }
+    const small = el.querySelector('small');
+    el.insertBefore(tabs, small);
+    el.insertBefore(pane, small);
+    sel('s');
+  }
+  function labTable(labs) {
+    const cols = [['hb', 'Hb'], ['wbc', 'TC'], ['plt', 'Plt'], ['urea', 'Urea'], ['creat', 'Creat'], ['na', 'Na'], ['k', 'K'], ['sugar', 'Sugar'], ['bili', 'Bili'], ['sgpt', 'SGPT']]
+      .filter((x) => labs.some((l) => l[x[0]]));
+    return '<div class="tbl"><table><tr><th>Date</th>' + cols.map((x) => '<th>' + x[1] + '</th>').join('') + '</tr>'
+      + labs.map((l) => '<tr><td>' + esc(l.date) + '</td>' + cols.map((x) => '<td>' + esc(l[x[0]] || '') + '</td>').join('') + '</tr>').join('') + '</table></div>';
+  }
+  function vitalsChart(tr) {
+    const series = [['hr', 'HR', '#f87171'], ['sbp', 'SBP', '#22d3ee'], ['spo2', 'SpO2', '#4ade80'], ['temp', 'Temp', '#facc15'], ['rr', 'RR', '#c084fc']]
+      .filter((s) => tr.filter((t) => Number(t[s[0]])).length > 1);
+    const W = 600, H = 120;
+    let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none">';
+    for (const s of series) {
+      const v = tr.map((t) => Number(t[s[0]]) || null);
+      const ok = v.filter((x) => x != null);
+      const lo = Math.min(...ok), hi = Math.max(...ok), span = Math.max(1, hi - lo);
+      const pts = v.map((x, i) => x == null ? null : [8 + i * (W - 16) / Math.max(1, v.length - 1), H - 10 - (x - lo) * (H - 20) / span]).filter(Boolean);
+      svg += '<polyline fill="none" stroke="' + s[2] + '" stroke-width="2.5" points="' + pts.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ') + '"/>';
+    }
+    svg += '</svg>';
+    const last = tr[tr.length - 1] || {};
+    return svg + '<div style="display:flex;gap:12px;flex-wrap:wrap;font-size:12px">' + series.map((s) => '<span style="color:' + s[2] + '">● ' + s[1] + ' '
+      + esc(Math.min(...tr.map((t) => Number(t[s[0]]) || Infinity))) + '–' + esc(Math.max(...tr.map((t) => Number(t[s[0]]) || -Infinity))) + '</span>').join('')
+      + '</div><small>' + tr.length + ' readings, ' + esc(tr[0].when || '') + ' to ' + esc(last.when || '') + ' · each line on its own scale</small>';
+  }
+  function studyList(c) {
+    const mineCase = c.by === myId();
+    let h = '<div class="thumbs">';
+    for (const s of c.studies) for (const f of s.files || [])
+      h += '<button data-f="' + esc(f.id) + '"' + (mineCase ? '' : ' disabled') + '><b>' + esc(s.kind) + '</b> · ' + esc(s.date || '') + (f.part ? ' · ' + esc(f.part) : '')
+        + (s.impression ? '<br><small>' + esc(s.impression) + '</small>' : '') + '</button>';
+    return h + '</div><small>' + (mineCase ? 'Tap a picture to put it on the whiteboard. You cover the name on it first.' : 'The presenter can put these on the whiteboard.') + '</small>';
+  }
+  function caseImage(c, fid) {
+    if (c.by !== myId()) return;
+    toast('Opening the picture…');
+    Promise.resolve(app('file', fid)).then((data) => {
+      if (!data) { toast('Could not get this picture: check the internet, or open it once in the patient\'s Imaging'); return; }
+      const mime = String(data).startsWith('/9j') ? 'image/jpeg' : String(data).startsWith('UklG') ? 'image/webp' : 'image/png';
+      return loadImg('data:' + mime + ';base64,' + data).then((img) => { boardOpen(img, true); B.cover = true; boardBar(); toast('Cover the name and IP number on the picture, then tap Show everyone'); });
+    }).catch(() => toast('Could not open that picture'));
+  }
+
+  // ---------- 6. grand rounds mode ----------
+  function setGr(g) {
+    S.gr = g && g.on ? g : null;
+    document.body.classList.toggle('gr', !!S.gr);
+    if (S.gr && !host && S.gr.presenter !== myId() && S.floor !== myId() && room() && room().localParticipant.isMicrophoneEnabled) {
+      room().localParticipant.setMicrophoneEnabled(false).then(C.draw).catch(() => { });
+      toast('🎓 Grand rounds: your mic is off. Raise ✋ to speak');
+    }
+    badges();
+    C.draw();
+  }
+  function grMenu() {
+    const ppl = [room().localParticipant, ...remotes().filter((p) => !C.waitingP(p))];
+    let h = '<p>A stage for the presenter and the HOD, with everyone else in a small strip. Members raise ✋ and you give them the floor, in the order they asked. Whoever talks is spotlighted.</p>';
+    h += '<label style="font-size:12px;color:var(--muted)">Presenter</label><select id="grP">' + ppl.map((p) => '<option value="' + esc(p.identity) + '"' + (S.gr && S.gr.presenter === p.identity ? ' selected' : '') + '>' + esc(p.name || p.identity) + '</option>').join('') + '</select>';
+    h += '<div class="row2"><button class="btn gold" data-go>' + (S.gr ? 'Change the presenter' : 'Start grand rounds') + '</button>' + (S.gr ? '<button class="btn red" data-end>End grand rounds</button>' : '') + '</div>';
+    h += queueHtml();
+    const sh = sheet('🎓 Grand rounds', h);
+    on(sh, '[data-go]', () => { const g = { on: true, presenter: $('grP').value }; setGr(g); sendX({ gr: g }); closeSheet(); toast('🎓 Grand rounds started'); });
+    on(sh, '[data-end]', () => { setGr(null); sendX({ gr: { on: false } }); S.floor = ''; sendX({ floor: '' }); closeSheet(); });
+    wireQueue(sh);
+  }
+  function queue() {
+    return remotes().filter((p) => (p.attributes || {}).hand === '1').sort((a, b) => (S.handAt[a.identity] || 0) - (S.handAt[b.identity] || 0));
+  }
+  function queueHtml() {
+    const q = queue();
+    let h = '<div class="card2"><b>✋ Raise-hand queue (' + q.length + ')</b>';
+    if (!q.length) h += '<p>Nobody has a hand up.</p>';
+    q.forEach((p, i) => {
+      h += '<div class="row" style="display:flex;gap:8px;align-items:center;padding:5px 0"><span style="flex:1">' + (i + 1) + '. ' + esc(p.name || p.identity)
+        + (S.handAt[p.identity] ? ' <small style="color:var(--muted)">· ' + Math.max(0, Math.round((Date.now() - S.handAt[p.identity]) / 60000)) + ' min</small>' : '') + '</span>'
+        + '<button class="btn cyan" data-floor="' + esc(p.identity) + '">' + (S.floor === p.identity ? 'Has the floor' : 'Give the floor') + '</button></div>';
+    });
+    if (S.floor) h += '<div class="row2"><button class="btn" data-take>Take the floor back from ' + esc(nameOf(S.floor)) + '</button></div>';
+    return h + '</div>';
+  }
+  function wireQueue(box) {
+    box.querySelectorAll('[data-floor]').forEach((b) => {
+      b.onclick = () => { S.floor = b.dataset.floor; sendX({ floor: S.floor }); toast('🎤 ' + nameOf(S.floor) + ' has the floor'); C.draw(); if ($('sheet').style.display === 'block') grMenu(); };
+    });
+    const t = box.querySelector('[data-take]');
+    if (t) t.onclick = () => { S.floor = ''; sendX({ floor: '' }); C.draw(); if ($('sheet').style.display === 'block') grMenu(); };
+  }
+  function onFloor(id) {
+    S.floor = id || '';
+    if (id && id === myId()) {
+      toast('🎤 The host gave you the floor: speak now');
+      if (room() && !room().localParticipant.isMicrophoneEnabled) room().localParticipant.setMicrophoneEnabled(true).then(C.draw).catch(() => { });
+      room().localParticipant.setAttributes({ hand: '' }).catch(() => { });
+    }
+    C.draw();
+  }
+
+  // ---------- 7. instant quiz with a live leaderboard (points to the PG Arena) ----------
+  let QZ = null;        // the host's running quiz
+  let QA = null;        // the question on this screen: {id, i, n, q, opts, secs, at, pick}
+  function quizMenu() {
+    const items = (quizMenu.items = quizMenu.items || []);
+    let h = '<p>MCQs pop up on everyone\'s screen with a countdown. Faster right answers score more (10 + up to 5). The top 10 show after each question; points go to each PG\'s PG Arena.</p>';
+    h += '<input type="text" id="qzT" maxlength="80" placeholder="Quiz name, e.g. Heart failure quiz" value="' + esc(quizMenu.title || '') + '">';
+    h += '<div class="card2"><b>Questions (' + items.length + ')</b>' + (items.length ? '<ol style="margin:6px 0;padding-left:20px">' + items.map((x, i) => '<li>' + esc(x.q) + ' <small style="color:var(--muted)">(' + 'ABCD'[x.answer] + ')</small> <button class="btn red" style="padding:2px 8px" data-del="' + i + '">✕</button></li>').join('') + '</ol>' : '<p>Add questions below or from the question bank.</p>') + '</div>';
+    h += '<div class="card2"><b>Add a question</b><input type="text" id="qzQ" maxlength="220" placeholder="Question">'
+      + [0, 1, 2, 3].map((i) => '<input type="text" class="qzO" maxlength="90" placeholder="Option ' + 'ABCD'[i] + (i > 1 ? ' (optional)' : '') + '">').join('')
+      + '<label style="font-size:12px;color:var(--muted)">Right answer <select id="qzR"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select></label>'
+      + '<div class="row2"><button class="btn" data-add>Add</button></div></div>';
+    if (bridge()) h += '<div class="card2"><b>From the question bank</b><input type="text" id="qzS" placeholder="Topic, e.g. dengue, ECG, stroke (empty: any)"><div class="row2"><button class="btn" data-bank>Find 10 questions</button></div><div id="qzB"></div></div>';
+    h += '<label style="font-size:12px;color:var(--muted)">Seconds for each question <select id="qzSec"><option>15</option><option selected>20</option><option>30</option><option>45</option></select></label>';
+    h += '<div class="row2"><button class="btn gold" data-start' + (items.length ? '' : ' disabled') + '>Start the quiz</button></div>';
+    const sh = sheet('🧠 Instant quiz', h);
+    const keepTitle = () => { quizMenu.title = $('qzT').value; };
+    sh.querySelectorAll('[data-del]').forEach((b) => { b.onclick = () => { keepTitle(); items.splice(Number(b.dataset.del), 1); quizMenu(); }; });
+    on(sh, '[data-add]', () => {
+      keepTitle();
+      const q = $('qzQ').value.trim(), opts = [...sh.querySelectorAll('.qzO')].map((i) => i.value.trim()).filter(Boolean), a = Number($('qzR').value);
+      if (!q || opts.length < 2) { toast('Type the question and at least two options'); return; }
+      if (a >= opts.length) { toast('The right answer must be one of the options'); return; }
+      items.push({ q, opts, answer: a });
+      quizMenu();
+    });
+    on(sh, '[data-bank]', () => {
+      let list = [];
+      try { list = JSON.parse(app('mcqs', $('qzS').value.trim()) || '[]'); } catch (e) { }
+      const box = $('qzB');
+      if (!list.length) { box.innerHTML = '<p>No questions found for that topic.</p>'; return; }
+      box.innerHTML = list.map((x, i) => '<label style="display:flex;gap:8px;font-size:13px;margin:6px 0"><input type="checkbox" data-i="' + i + '" checked> <span>' + esc(x.q) + (x.subject ? ' <small style="color:var(--muted)">· ' + esc(x.subject) + '</small>' : '') + '</span></label>').join('')
+        + '<button class="btn" data-addb>Add the ticked ones</button>';
+      on(box, '[data-addb]', () => {
+        keepTitle();
+        box.querySelectorAll('[data-i]').forEach((c) => { if (c.checked) { const x = list[Number(c.dataset.i)]; items.push({ q: x.q, opts: x.opts.slice(0, 4), answer: x.answer, why: x.why || '' }); } });
+        quizMenu();
+      });
+    });
+    on(sh, '[data-start]', () => {
+      keepTitle();
+      if (!items.length) return;
+      QZ = { id: rid(), title: $('qzT').value.trim() || 'MedSphere quiz', items: items.slice(), secs: Number($('qzSec').value) || 20, i: -1, answers: new Map(), totals: new Map() };
+      quizMenu.items = [];
+      quizMenu.title = '';
+      closeSheet();
+      quizNext();
+    });
+  }
+  function quizNext() {
+    if (!QZ) return;
+    QZ.i++;
+    if (QZ.i >= QZ.items.length) { quizEnd(); return; }
+    const it = QZ.items[QZ.i];
+    QZ.answers = new Map();
+    const q = { id: QZ.id, title: QZ.title, i: QZ.i, n: QZ.items.length, q: it.q, opts: it.opts, secs: QZ.secs };
+    sendX({ qz: q });
+    showQ(q);
+    clearTimeout(QZ.t);
+    QZ.t = setTimeout(quizReveal, (QZ.secs + 1.5) * 1000);
+  }
+  function quizReveal() {
+    if (!QZ) return;
+    clearTimeout(QZ.t);
+    const it = QZ.items[QZ.i];
+    const dist = it.opts.map(() => 0);
+    for (const [id, a] of QZ.answers) {
+      dist[a.ans] = (dist[a.ans] || 0) + 1;
+      const right = a.ans === it.answer;
+      const pts = right ? 10 + Math.max(0, Math.round(5 * (QZ.secs * 1000 - Math.min(a.ms, QZ.secs * 1000)) / (QZ.secs * 1000))) : 0;
+      const t = QZ.totals.get(id) || { name: a.name, pts: 0, right: 0 };
+      t.pts += pts;
+      t.right += right ? 1 : 0;
+      QZ.totals.set(id, t);
+    }
+    const board = [...QZ.totals.entries()].sort((a, b) => b[1].pts - a[1].pts).slice(0, 10).map(([id, t]) => [id, t.name, t.pts]);
+    const r = { id: QZ.id, i: QZ.i, right: it.answer, dist, board, why: it.why || '', last: QZ.i === QZ.items.length - 1 };
+    sendX({ qr: r });
+    showResult(r);
+  }
+  function quizEnd() {
+    if (!QZ) return;
+    const totals = {};
+    for (const [id, t] of QZ.totals) totals[id] = [t.pts, t.right];
+    const board = [...QZ.totals.entries()].sort((a, b) => b[1].pts - a[1].pts).slice(0, 10).map(([id, t]) => [id, t.name, t.pts]);
+    const e = { id: QZ.id, title: QZ.title, n: QZ.items.length, board, totals };
+    sendX({ qend: e });
+    S.quizLog.push({ title: QZ.title, n: QZ.items.length, top: board.slice(0, 3).map((b) => b[1] + ' ' + b[2]).join(', ') || 'nobody answered' });
+    showEnd(e);
+    QZ = null;
+  }
+  function overlay(html) {
+    const q = $('quiz');
+    q.innerHTML = '<button class="btn close" data-qx>✕</button><div class="qwrap">' + html + '</div>';
+    q.style.display = 'block';
+    on(q, '[data-qx]', () => { q.style.display = 'none'; });
+    return q;
+  }
+  function showQ(q) {
+    QA = Object.assign({}, q, { at: Date.now(), pick: null });
+    const draw = () => {
+      if (!QA || QA.id !== q.id || QA.i !== q.i || QA.done) return;
+      const left = Math.max(0, q.secs - (Date.now() - QA.at) / 1000);
+      const ring = $('quiz').querySelector('.ring');
+      if (ring) { ring.style.setProperty('--pct', (left * 100 / q.secs) + '%'); ring.querySelector('span').textContent = Math.ceil(left); }
+      if (host && QZ) { const c = $('quiz').querySelector('[data-count]'); if (c) c.textContent = QZ.answers.size + ' answered'; }
+      if (left > 0) requestAnimationFrame(draw);
+      else $('quiz').querySelectorAll('.opts button').forEach((b) => { b.disabled = true; });
+    };
+    const ov = overlay('<div class="qn">🧠 ' + esc(q.title) + ' · QUESTION ' + (q.i + 1) + ' OF ' + q.n + '</div><div class="ring"><span>' + q.secs + '</span></div><div class="qq">' + esc(q.q) + '</div>'
+      + '<div class="opts">' + q.opts.map((o, i) => '<button data-o="' + i + '"><i>' + 'ABCD'[i] + '</i>' + esc(o) + '</button>').join('') + '</div>'
+      + (host && QZ ? '<p style="margin-top:14px"><span data-count>0 answered</span> · <button class="btn gold" data-reveal>Show the answer now</button></p>' : '<p style="color:var(--muted);font-size:13px;margin-top:14px">' + (host ? 'Hosts watch; members answer.' : 'Tap your answer. Faster right answers score more.') + '</p>'));
+    ov.querySelectorAll('[data-o]').forEach((b) => {
+      b.onclick = () => {
+        if (host || QA.pick != null) return;
+        QA.pick = Number(b.dataset.o);
+        ov.querySelectorAll('[data-o]').forEach((x) => { x.classList.toggle('pick', x === b); x.classList.toggle('dim', x !== b); x.disabled = true; });
+        sendX({ qa: { id: q.id, i: q.i, ans: QA.pick, ms: Date.now() - QA.at, name: P.n || '' } }, hostsNow());
+      };
+    });
+    on(ov, '[data-reveal]', quizReveal);
+    requestAnimationFrame(draw);
+  }
+  function lbHtml(board) {
+    return '<div class="lb">' + (board.length ? board.map((b, i) => '<div class="' + (b[0] === myId() ? 'me' : '') + '"><b>' + (i === 0 ? '👑' : i === 1 ? '🥈' : i === 2 ? '🥉' : (i + 1) + '.') + '</b><span>' + esc(b[1]) + '</span><b>' + b[2] + '</b></div>').join('') : '<p style="color:var(--muted)">Nobody scored yet.</p>') + '</div>';
+  }
+  function showResult(r) {
+    if (QA && QA.id === r.id) QA.done = true;
+    const q = QA && QA.id === r.id && QA.i === r.i ? QA : null;
+    const total = r.dist.reduce((a, b) => a + b, 0);
+    const mine = q && q.pick != null ? (q.pick === r.right ? '✅ Right!' : '❌ Not this time') : '';
+    const ov = overlay('<div class="qn">ANSWER ' + (r.i + 1) + '</div>' + (q ? '<div class="qq">' + esc(q.q) + '</div><div class="opts">' + q.opts.map((o, i) => '<button class="' + (i === r.right ? 'right' : 'dim') + (q.pick === i ? ' pick' : '') + '"><i>' + 'ABCD'[i] + '</i>' + esc(o) + ' · ' + (r.dist[i] || 0) + '</button>').join('') + '</div>' : '')
+      + (mine ? '<h2>' + mine + '</h2>' : '') + (r.why ? '<p style="color:var(--muted)">' + esc(r.why) + '</p>' : '') + '<p style="color:var(--muted)">' + total + ' answered</p>' + lbHtml(r.board)
+      + (host && QZ ? '<p><button class="btn gold" data-next>' + (r.last ? 'Final results' : 'Next question') + '</button></p>' : ''));
+    on(ov, '[data-next]', quizNext);
+  }
+  function showEnd(e) {
+    const me = (e.totals || {})[myId()];
+    let saved = '';
+    if (me && !host && !guest) {
+      const r = app('quizScore', JSON.stringify({ quiz_id: e.id, title: e.title, room: P.r || '', score: me[0], correct: me[1], total: e.n }));
+      saved = r ? '<p style="color:#a7f3d0">⭐ ' + me[0] + ' points added to your PG Arena</p>' : '';
+    }
+    overlay('<div class="qn">🏆 ' + esc(e.title) + ' · FINAL</div><h2 style="margin:8px 0">' + (me ? 'You scored ' + me[0] + ' (' + me[1] + ' of ' + e.n + ' right)' : 'Final leaderboard') + '</h2>' + saved + lbHtml(e.board));
+    for (let i = 0; i < 18; i++) setTimeout(() => { const f = document.createElement('div'); f.className = 'float'; f.textContent = ['🎉', '⭐', '🏆', '👏'][i % 4]; f.style.left = (5 + Math.random() * 85) + '%'; f.style.zIndex = 10; document.body.appendChild(f); setTimeout(() => f.remove(), 2700); }, i * 120);
+  }
+
+  // ---------- 8. guest expert link ----------
+  function guestMenu() {
+    if (/^(unit|q)-/.test(P.r || '')) { sheet('🌐 Guest expert link', '<p>Guests can join the Department hall and scheduled meetings, not the unit rooms (patients are discussed there).</p>'); return; }
+    const sh = sheet('🌐 Invite a guest expert', '<p>A link for an outside professor to join this meeting without a TVMCHMED account (Chrome or Edge). It lets in one person at a time, ends at the time you pick, '
+      + 'and the guest waits in the waiting room until a host lets them in. Guests never see the ward cases list.</p>'
+      + '<input type="text" id="gN" maxlength="60" placeholder="Guest\'s name (optional), e.g. Dr. R. Kumar, CMC Vellore">'
+      + '<label style="font-size:12px;color:var(--muted)">The link works for <select id="gH"><option value="2">2 hours</option><option value="4" selected>4 hours</option><option value="8">8 hours</option><option value="12">12 hours</option></select></label>'
+      + '<div class="row2"><button class="btn gold" data-make>Make the link</button></div><div id="gOut"></div>');
+    on(sh, '[data-make]', async () => {
+      const b = sh.querySelector('[data-make]');
+      b.disabled = true;
+      try {
+        const r = await fetch(P.f, { method: 'POST', headers: { Authorization: 'Bearer ' + P.a, apikey: P.p, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ action: 'guest', room: P.r, name: $('gN').value.trim(), hours: Number($('gH').value) }) });
+        const j = await r.json();
+        if (j.error || !j.g) { $('gOut').innerHTML = '<p>' + esc(j.error || 'The server did not make a link') + (r.status === 400 || !j.error ? '. The admin may need to update the MedSphere server (version 11.63).' : '') + '</p>'; b.disabled = false; return; }
+        const site = P.w || (location.protocol === 'https:' && location.host !== 'medsphere.tvmchmed' ? location.origin + location.pathname.replace(/[^/]*$/, '') : 'https://tvmchmed.github.io/');
+        const link = site + 'medsphere.html#g=' + encodeURIComponent(j.g) + '&f=' + encodeURIComponent(P.f) + '&p=' + encodeURIComponent(P.p);
+        const until = new Date(j.expires).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+        const text = 'You are invited to join "' + (P.ti || 'our meeting') + '" of the Department of Medicine, Tirunelveli Medical College, on MedSphere (encrypted). Open this link in Chrome or Edge, type your name and wait to be let in. Valid until ' + until + ':\n' + link;
+        $('gOut').innerHTML = '<div class="card2"><b>Link ready (until ' + esc(until) + ')</b><textarea rows="3" readonly>' + esc(link) + '</textarea><div class="row2"><button class="btn cyan" data-sh>Share on WhatsApp</button></div></div>';
+        on($('gOut'), '[data-sh]', () => share(text));
+      } catch (e) { $('gOut').innerHTML = '<p>Could not reach the server.</p>'; b.disabled = false; }
+    });
+  }
+
+  // ---------- 9. breakout rooms ----------
+  const groupOf = (id) => (S.bo ? (S.bo.groups[id] || (S.visit[id] != null && C.isHost(byId(id)) ? S.visit[id] : '')) : '');
+  function sameGroup(id) {
+    if (!S.bo || !id) return true;
+    return groupOf(id) === groupOf(myId());
+  }
+  function boMenu() {
+    const ppl = remotes().filter((p) => !C.waitingP(p) && !C.isHost(p));
+    const draft = boMenu.draft || (boMenu.draft = { groups: {}, labels: [] });
+    const split = (mode) => {
+      draft.groups = {};
+      if (mode === 'unit') {
+        const labels = new Set();
+        for (const p of ppl) { const u = unitOf(p) || 'Others'; draft.groups[p.identity] = u; labels.add(u); }
+        draft.labels = [...labels].sort();
+      } else {
+        const n = Number(mode);
+        draft.labels = Array.from({ length: n }, (_, i) => 'Group ' + (i + 1));
+        ppl.slice().sort(() => Math.random() - 0.5).forEach((p, i) => { draft.groups[p.identity] = draft.labels[i % n]; });
+      }
+      boMenu();
+    };
+    let h = '';
+    if (S.bo) {
+      h += '<p>Breakout rooms are running' + (S.bo.until ? ' · ' + fmt(Math.max(0, (S.bo.until - Date.now()) / 1000)) + ' left' : '') + '. Visit a group to listen and talk there.</p><div class="row2">'
+        + ['', ...S.bo.labels].map((g) => '<button class="btn' + (groupOf(myId()) === g ? ' gold' : '') + '" data-visit="' + esc(g) + '">' + (g ? esc(g) : 'Main room') + '</button>').join('') + '</div>'
+        + '<div class="row2"><button class="btn red" data-end>Bring everyone back</button></div>';
+      for (const g of S.bo.labels) h += '<div class="grp"><b>' + esc(g) + '</b><div class="pp">' + Object.keys(S.bo.groups).filter((id) => S.bo.groups[id] === g).map((id) => '<button disabled>' + esc(nameOf(id)) + '</button>').join('') + '</div></div>';
+    } else {
+      h += '<p>Split the PGs into small groups for case work. Each group hears and sees only its own members (the server keeps them apart). Hosts can visit any group. Captions, questions and polls stay for everyone.</p>';
+      h += '<div class="row2"><button class="btn" data-split="unit">By unit</button><button class="btn" data-split="2">2 groups</button><button class="btn" data-split="3">3 groups</button><button class="btn" data-split="4">4 groups</button></div>';
+      if (draft.labels.length) {
+        h += '<p>Tap a name to move them to the next group.</p>';
+        for (const g of draft.labels) h += '<div class="grp"><b>' + esc(g) + '</b><div class="pp">' + ppl.filter((p) => draft.groups[p.identity] === g).map((p) => '<button data-mv="' + esc(p.identity) + '">' + esc(p.name || p.identity) + '</button>').join('') + '</div></div>';
+        h += '<label style="font-size:12px;color:var(--muted)">Time <select id="boT"><option value="0">No timer</option><option value="5">5 min</option><option value="10" selected>10 min</option><option value="15">15 min</option><option value="20">20 min</option><option value="30">30 min</option></select></label>';
+        h += '<div class="row2"><button class="btn gold" data-start>Open the breakout rooms</button></div>';
+      }
+      if (!ppl.length) h += '<p>Nobody to split yet.</p>';
+    }
+    const sh = sheet('🧩 Breakout rooms', h);
+    sh.querySelectorAll('[data-split]').forEach((b) => { b.onclick = () => split(b.dataset.split); });
+    sh.querySelectorAll('[data-mv]').forEach((b) => {
+      b.onclick = () => { const id = b.dataset.mv; const i = draft.labels.indexOf(draft.groups[id]); draft.groups[id] = draft.labels[(i + 1) % draft.labels.length]; boMenu(); };
+    });
+    on(sh, '[data-start]', () => {
+      const min = Number($('boT').value) || 0;
+      const bo = { groups: Object.assign({}, draft.groups), labels: draft.labels.slice(), until: min ? Date.now() + min * 60000 : 0 };
+      boMenu.draft = null;
+      setBo(bo);
+      sendX({ bo });
+      closeSheet();
+      toast('🧩 Breakout rooms are open');
+    });
+    sh.querySelectorAll('[data-visit]').forEach((b) => { b.onclick = () => { S.visit[myId()] = b.dataset.visit; sendX({ bov: { id: myId(), g: b.dataset.visit } }); applyBo(); boMenu(); }; });
+    on(sh, '[data-end]', () => { setBo(null); sendX({ bo: null }); closeSheet(); toast('Everyone is back in the main room'); });
+  }
+  function setBo(bo) {
+    const was = !!S.bo;
+    S.bo = bo && bo.labels ? bo : null;
+    if (!S.bo) S.visit = {};
+    if (S.bo && !host) toast('🧩 You are in ' + (S.bo.groups[myId()] || 'the main room') + (S.bo.until ? ' for ' + Math.round((S.bo.until - Date.now()) / 60000) + ' min' : ''));
+    if (!S.bo && was && !host) toast('🧩 Back in the main room');
+    applyBo();
+  }
+  async function applyBo() {
+    const r = room();
+    if (!r) return;
+    const lp = r.localParticipant;
+    try {
+      if (!S.bo) await lp.setTrackSubscriptionPermissions(true);
+      else {
+        const mine = groupOf(myId());
+        // members let their own group and every host hear them (a host may visit); a host lets only the group they are in hear them
+        const allow = remotes().filter((p) => groupOf(p.identity) === mine || (!host && C.isHost(p)))
+          .map((p) => ({ participantIdentity: p.identity, allowAll: true }));
+        await lp.setTrackSubscriptionPermissions(false, allow);
+      }
+    } catch (e) { }
+    // a host hears only the group they visit
+    for (const p of remotes()) for (const pub of p.trackPublications.values()) {
+      const want = !S.bo || sameGroup(p.identity) || (!host && C.isHost(p) && groupOf(p.identity) === groupOf(myId()));
+      const cam = pub.source === LK.Track.Source.Camera;
+      try { pub.setSubscribed(want && !(cam && S.low)); } catch (e) { }
+    }
+    badges();
+    C.draw();
+  }
+
+  // ---------- 10. low-network mode ----------
+  async function setLow(onOff) {
+    S.low = !!onOff;
+    const r = room();
+    if (!r) return;
+    if (S.low) { try { await r.localParticipant.setCameraEnabled(false); } catch (e) { } }
+    for (const p of remotes()) for (const pub of p.trackPublications.values()) {
+      try {
+        if (pub.source === LK.Track.Source.Camera) pub.setSubscribed(!S.low && (!S.bo || sameGroup(p.identity)));
+        if (pub.source === LK.Track.Source.ScreenShare && pub.setVideoQuality) pub.setVideoQuality(S.low ? LK.VideoQuality.LOW : LK.VideoQuality.HIGH);
+      } catch (e) { }
+    }
+    toast(S.low ? '📶 Low-network mode: voices and the shared screen only' : 'Video is back on');
+    badges();
+    C.draw();
+  }
+
+  // ---------- the ✨ menu ----------
+  function tool(id, ic, title, sub, onOff) {
+    return '<button class="tool' + (onOff ? ' on' : '') + '" data-t="' + id + '"><span class="ic">' + ic + '</span><span><b>' + title + '</b><small>' + sub + '</small></span></button>';
+  }
+  function moreMenu() {
+    const m = $('more');
+    if (m.style.display === 'block') { m.style.display = 'none'; return; }
+    closeSheet();
+    $('people').style.display = 'none';
+    $('qaBox').style.display = 'none';
+    $('moreDot').style.display = 'none';
+    let h = '<h3>✨ MedSphere Plus</h3><div class="sec">For everyone</div><div class="grid2">';
+    h += tool('caps', '💬', 'Captions', S.caps ? 'Language: ' + ({ said: 'as spoken', en: 'English', ta: 'தமிழ்', off: 'hidden' })[S.capLang] : host ? 'Turn on for the room' : 'The host turns them on', S.caps && S.capLang !== 'off');
+    h += tool('board', '✏️', 'Whiteboard', 'Draw on X-ray, ECG, CT', !!B.id);
+    h += tool('low', '📶', 'Low network', 'Voices + shared screen only', S.low);
+    if (S.gr || S.floor) h += tool('queue', '✋', 'Hand queue', queue().length + ' waiting', false);
+    h += '</div>';
+    if (host) {
+      h += '<div class="sec">Host</div><div class="grid2">';
+      h += tool('rec', '🔴', REC ? 'Stop recording' : 'Record', REC ? fmt(recSecs()) + ' recorded' : 'Voices, with chapters', !!REC);
+      h += tool('chap', '📑', 'Chapters', S.chap ? 'Now: ' + S.chap.name : 'History, Exam, Discussion…', false);
+      h += tool('notes', '📝', 'AI notes', S.notesSaved ? 'Saved ✓' : 'Summary, decisions, tasks', S.notesSaved);
+      h += tool('quiz', '🧠', 'Instant quiz', QZ ? 'Running' : 'MCQs + leaderboard', !!QZ);
+      h += tool('gr', '🎓', 'Grand rounds', S.gr ? 'Presenter: ' + nameOf(S.gr.presenter) : 'Stage + hand queue', !!S.gr);
+      h += tool('bo', '🧩', 'Breakout rooms', S.bo ? S.bo.labels.length + ' groups open' : 'By unit or in groups', !!S.bo);
+      h += tool('guest', '🌐', 'Guest expert', 'One-time safe link', false);
+      h += '</div>';
+    }
+    m.innerHTML = h;
+    m.style.display = 'block';
+    m.querySelectorAll('[data-t]').forEach((b) => {
+      b.onclick = () => {
+        const t = b.dataset.t;
+        m.style.display = 'none';
+        if (t === 'caps') capsMenu();
+        else if (t === 'board') boardMenu();
+        else if (t === 'low') setLow(!S.low);
+        else if (t === 'queue') { const sh = sheet('✋ Raise-hand queue', queueHtml()); if (host) wireQueue(sh); else sh.querySelectorAll('[data-floor],[data-take]').forEach((x) => x.remove()); }
+        else if (t === 'rec') { if (REC) recStop(); else recStart(); }
+        else if (t === 'chap') chapMenu();
+        else if (t === 'notes') { if (S.notes) showNotes(); else makeNotes(); }
+        else if (t === 'quiz') { if (QZ) toast('A quiz is running'); else quizMenu(); }
+        else if (t === 'gr') grMenu();
+        else if (t === 'bo') boMenu();
+        else if (t === 'guest') guestMenu();
+      };
+    });
+  }
+  function capsMenu() {
+    const eng = capEngine();
+    let h = '<p>Subtitles while people speak. Each speaker\'s own phone turns their voice into text with their own AI key (Gemini), or Chrome\'s own captions on a computer. Nothing is kept unless the host saves AI notes.</p>';
+    if (host) h += '<div class="row2"><button class="btn ' + (S.caps ? 'red' : 'gold') + '" data-room>' + (S.caps ? 'Turn captions off for everyone' : 'Turn captions on for everyone') + '</button></div>';
+    h += '<label style="font-size:12px;color:var(--muted)">Show captions</label><div class="mini">' + [['said', 'As spoken'], ['en', 'English'], ['ta', 'தமிழ்'], ['off', 'Hide']].map((x) => '<button class="tab' + (S.capLang === x[0] ? ' sel' : '') + '" data-l="' + x[0] + '">' + x[1] + '</button>').join('') + '</div>';
+    if (eng === 'speech') h += '<label style="font-size:12px;color:var(--muted)">I speak mostly</label><div class="mini">' + [['en', 'English'], ['ta', 'தமிழ்']].map((x) => '<button class="tab' + (S.speak === x[0] ? ' sel' : '') + '" data-s="' + x[0] + '">' + x[1] + '</button>').join('') + '</div>';
+    h += '<div class="card2">' + (eng === 'gemini' ? '✅ Your voice is captioned by Gemini on this phone (every 7 seconds, in Tamil and English).'
+      : eng === 'speech' ? '✅ Your voice is captioned by this browser (live).' : '⚠️ Your own voice will not be captioned: ' + esc(capWhy()) + ' You still see everyone else\'s captions.') + '</div>';
+    const sh = sheet('💬 Live captions', h);
+    on(sh, '[data-room]', () => { const v = !S.caps; setCaps(v); sendX({ caps: v }); capsMenu(); });
+    sh.querySelectorAll('[data-l]').forEach((b) => { b.onclick = () => { S.capLang = b.dataset.l; showCaps(); capsMenu(); }; });
+    sh.querySelectorAll('[data-s]').forEach((b) => { b.onclick = () => { S.speak = b.dataset.s; if (S.caps) capStart(); capsMenu(); }; });
+  }
+  function chapMenu() {
+    const sh = sheet('📑 Chapters', '<p>Mark where each part of the discussion starts. Everyone sees the chapter; the recording and the AI notes keep them, so you can jump to "Examination" later.</p>'
+      + '<div class="row2">' + CHAPTERS.map((c) => '<button class="btn' + (S.chap && S.chap.name === c ? ' gold' : '') + '" data-c="' + esc(c) + '">' + esc(c) + '</button>').join('') + '</div>'
+      + '<input type="text" id="chN" maxlength="40" placeholder="Another chapter name"><div class="row2"><button class="btn" data-add>Start this chapter</button></div>'
+      + (S.chapters.length > 1 ? '<div class="card2"><b>So far</b><ul>' + S.chapters.filter((c) => c.name !== 'Start').map((c) => '<li>' + esc(c.name) + (S.rec || c.t ? ' · ' + fmt(c.t) : '') + '</li>').join('') + '</ul></div>' : ''));
+    sh.querySelectorAll('[data-c]').forEach((b) => { b.onclick = () => { chapter(b.dataset.c); chapMenu(); }; });
+    on(sh, '[data-add]', () => { const n = $('chN').value.trim(); if (n) { chapter(n); chapMenu(); } });
+  }
+  function badges() {
+    const b = [];
+    if (S.rec) b.push('<span class="rec">● REC ' + fmt(recSecs()) + '</span>');
+    if (S.chap) b.push('<span class="chap">📑 ' + esc(S.chap.name) + '</span>');
+    if (S.gr) b.push('<span class="gr">🎓 Grand rounds</span>');
+    if (S.bo) b.push('<span class="bo">🧩 ' + esc(groupOf(myId()) || 'Main room') + (S.bo.until ? ' · ' + fmt(Math.max(0, (S.bo.until - Date.now()) / 1000)) : '') + '</span>');
+    if (S.low) b.push('<span class="low">📶 Low network</span>');
+    if (S.caps) b.push('<span>💬 Captions</span>');
+    if (guest) b.push('<span>🌐 Guest</span>');
+    $('badges').innerHTML = b.join('');
+    document.body.classList.toggle('hasb', b.length > 0);
+  }
+
+  // ---------- messages ----------
+  let xq = Promise.resolve();
+  function handle(o, p) {
+    const fromHost = C.isHost(p);
+    const who = p ? p.identity : '';
+    if (o.cap && o.cap.by === who) { o.cap.g = groupOf(who); addLine(o.cap, false); }
+    if (o.capi && o.capi.by === who) { S.interim.set(who, { name: o.capi.name, t: o.capi.t, at: Date.now() }); showCaps(); }
+    if (o.capfix) applyFix(o.capfix);
+    if ('caps' in o && fromHost) setCaps(o.caps);
+    if ('rec' in o && fromHost) { S.rec = o.rec; toast(o.rec ? '🔴 ' + (o.rec.name || 'The host') + ' is recording the voices of this meeting' : 'Recording stopped'); badges(); }
+    if (o.chap && fromHost) { S.chap = o.chap; S.chapters.push(o.chap); toast('📑 Chapter: ' + o.chap.name); badges(); }
+    if (o.gr && fromHost) setGr(o.gr.on ? o.gr : null);
+    if ('floor' in o && fromHost) onFloor(o.floor);
+    if ('bo' in o && fromHost) setBo(o.bo);
+    if (o.bov && fromHost && o.bov.id === who) { S.visit[who] = o.bov.g; applyBo(); }
+    if (o.qz && fromHost) showQ(o.qz);
+    if (o.qa && host && QZ && o.qa.id === QZ.id && o.qa.i === QZ.i && who && !QZ.answers.has(who)) QZ.answers.set(who, { ans: Number(o.qa.ans), ms: Number(o.qa.ms) || 0, name: o.qa.name || nameOf(who) });
+    if (o.qr && fromHost) showResult(o.qr);
+    if (o.qend && fromHost) showEnd(o.qend);
+    if (o.st && fromHost) {
+      const s = o.st;
+      if (s.caps) setCaps(true, true);
+      S.rec = s.rec || null;
+      S.chap = s.chap || null;
+      if (s.gr) setGr(s.gr);
+      if (s.floor) S.floor = s.floor;
+      if (s.visit) S.visit = s.visit;
+      if (s.bo) setBo(s.bo);
+      if (S.rec) toast('🔴 This meeting is being recorded (voices only)');
+      badges();
+    }
+    if (o.wbs || o.wbi || o.wbp || o.wbu || o.wbc || o.wboff) onBoard(o, p);
+  }
+
+  // ---------- the hooks the meeting page calls ----------
+  window.MSX = {
+    data(d, p) {
+      if (!d || !d.x) return false;
+      xq = xq.then(() => openX(d.x)).then((o) => handle(o, p)).catch(() => { });
+      return true;
+    },
+    visible(p) {
+      if (!S.bo) return true;
+      if (host) return sameGroup(p.identity);
+      return sameGroup(p.identity) || (C.isHost(p) && groupOf(p.identity) === groupOf(myId()));
+    },
+    noVideo() { return S.low; },
+    tag(p) {
+      const t = [];
+      if (isGuestP(p)) t.push('Guest');
+      if (S.bo && groupOf(p.identity)) t.push(groupOf(p.identity));
+      if (S.floor === p.identity) t.push('🎤 floor');
+      return t.length ? ' · ' + t.join(' · ') : '';
+    },
+    drew(all) {
+      const r = room();
+      if (!r) return;
+      for (const p of all) {
+        S.seen.set(p.identity, p.name || p.identity);
+        const t = document.getElementById('p-' + p.identity);
+        if (!t) continue;
+        let tg = t.querySelector('.tagx');
+        const label = isGuestP(p) ? '🌐 Guest' : meta(p).role === 'hod' ? 'HOD' : (S.gr && S.gr.presenter === p.identity) ? 'Presenter' : '';
+        if (label && !tg) { tg = document.createElement('div'); tg.className = 'tagx'; t.appendChild(tg); }
+        if (tg) { if (label) tg.textContent = label; else tg.remove(); }
+        t.classList.toggle('floor', S.floor === p.identity);
+        let stage = false, order = 5;
+        if (S.gr) {
+          if (S.gr.presenter === p.identity) { stage = true; order = 0; }
+          else if (meta(p).role === 'hod') { stage = true; order = 1; }
+          else if (S.floor === p.identity) { stage = true; order = 2; }
+          else if (p.isSpeaking && p !== r.localParticipant) { S.spot = { id: p.identity, at: Date.now() }; }
+          if (!stage && S.spot && S.spot.id === p.identity && Date.now() - S.spot.at < 5000) { stage = true; order = 3; }
+        }
+        t.classList.toggle('stage', stage);
+        t.style.order = S.gr ? String(order) : '';
+      }
+    },
+    people(box) {
+      if (host && (S.gr || queue().length)) {
+        const d = document.createElement('div');
+        d.innerHTML = queueHtml();
+        box.appendChild(d);
+        wireQueue(d);
+      }
+    },
+    live() {
+      const r = room();
+      const E = LK.RoomEvent;
+      if (P.un && !guest) r.localParticipant.setAttributes({ unit: P.un }).catch(() => { });
+      r.on(E.ActiveSpeakersChanged, (sp) => { if (sp.some((p) => p === r.localParticipant)) spoke = true; });
+      r.on(E.ParticipantAttributesChanged, (ch, p) => {
+        if (!p) return;
+        const up = (p.attributes || {}).hand === '1';
+        if (up && !S.handAt[p.identity]) { S.handAt[p.identity] = Date.now(); if (host && S.gr) toast('✋ ' + (p.name || 'Someone') + ' raised a hand (' + queue().length + ' in the queue)'); }
+        if (!up) delete S.handAt[p.identity];
+      });
+      r.on(E.ConnectionQualityChanged, (q, p) => {
+        if (p !== r.localParticipant || S.low) return;
+        if (q === LK.ConnectionQuality.Poor || q === 'poor') { if (!S.poorSince) S.poorSince = Date.now(); }
+        else S.poorSince = 0;
+      });
+      r.on(E.LocalTrackPublished, (pub) => { if (pub && pub.track && pub.track.kind === 'audio') { recAdd(pub.track.mediaStreamTrack); if (S.caps) capStart(); } });
+      r.on(E.ParticipantConnected, () => { if (S.bo) applyBo(); });
+      setInterval(() => {
+        showCaps();
+        if (S.rec || S.bo) badges();
+        if (S.poorSince && Date.now() - S.poorSince > 10000 && !S.low && !tick.warned) {
+          tick.warned = true;
+          toast('📶 The connection is weak: tap ✨ → Low network for voices and slides only');
+          $('moreDot').style.display = 'block';
+        }
+        if (host && S.bo && S.bo.until && Date.now() > S.bo.until) { setBo(null); sendX({ bo: null }); toast('⏱ Breakout time is up: everyone is back'); }
+        if (capEng === 'speech' && S.caps) { if (!micTrack() && sr) { const x = sr; sr = null; x.onend = null; try { x.abort(); } catch (e) { } } else if (micTrack() && !sr) startSR(); }
+      }, 1000);
+      function tick() { }
+      badges();
+    },
+    subscribed(track, pub, p) {
+      if (track && track.kind === 'audio') recAdd(track.mediaStreamTrack);
+      if (pub && p && (S.low || S.bo)) {
+        const cam = pub.source === LK.Track.Source.Camera;
+        const want = !S.bo || sameGroup(p.identity) || (!host && C.isHost(p) && groupOf(p.identity) === groupOf(myId()));
+        if ((cam && S.low) || !want) try { pub.setSubscribed(false); } catch (e) { }
+      }
+    },
+    joined(p) {
+      S.seen.set(p.identity, p.name || p.identity);
+      if (host && (S.caps || S.rec || S.chap || S.gr || S.bo || S.floor))
+        sendX({ st: { caps: S.caps, rec: S.rec, chap: S.chap, gr: S.gr, floor: S.floor, bo: S.bo, visit: S.visit } }, [p.identity]);
+      if (B.id && !B.prep && B.owner === myId()) {
+        boardSend([p.identity]).then(() => { for (const s of B.strokes) sendX({ wbp: { b: B.id, s: s.id, c: s.c, hl: s.hl ? 1 : 0, p: s.p } }, [p.identity]); });
+      }
+    },
+    async beforeLeave() {
+      capStop();
+      if (REC) await recStop();
+      if (host && !S.notesSaved && bridge() && aiReady() && (S.lines.length > 3 || C.questions().size || chaps().length)) {
+        const yes = await ask('📝 Save AI notes first?', 'Make the meeting notes (summary, decisions, who does what) before you leave? You can check them before saving.', 'Make the notes', 'Leave without notes');
+        if (yes) {
+          await makeNotes();
+          await new Promise((res) => {
+            const t = setInterval(() => { if ($('sheet').style.display !== 'block') { clearInterval(t); res(); } }, 400);
+          });
+        }
+      }
+    },
+  };
+  $('moreBtn').onclick = moreMenu;
+  if (guest) $('moreBtn').title = 'Captions, whiteboard, low network';
+})();
+
+</script>
 </body>
 </html>

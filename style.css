@@ -162,3 +162,7 @@ html.dark body { background: #0b0f17; }
 /* department wall screen (8.60): full width on a TV, and its own dark colours stay as drawn in dark mode */
 html body.wall-screen #app { max-width: none; box-shadow: none; filter: none; }
 html.dark body.wall-screen #app img, html.dark body.wall-screen #app canvas { filter: none; }
+/* 12.60 Time Machine hour slider: teal track, white knob with a gold rim */
+.seek.seek-gold { -webkit-appearance: none; appearance: none; height: 14px; border-radius: 8px; background: linear-gradient(90deg, #0A4646, #15807C); outline: none; margin-top: 12px; }
+.seek.seek-gold::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 26px; height: 26px; border-radius: 50%; background: linear-gradient(#fff, #F3E7C6); border: 3px solid #E0A42A; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+.seek.seek-gold::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: linear-gradient(#fff, #F3E7C6); border: 3px solid #E0A42A; }

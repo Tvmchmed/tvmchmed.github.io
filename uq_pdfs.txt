@@ -1,0 +1,138 @@
+# The question paper PDFs on tnmgrmu.ac.in (Examination > Question Bank > Medical): course TAB paper TAB years TAB kind TAB url
+MD General Medicine	Paper I	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/10/204001_Gen-Med.pdf
+MD General Medicine	Paper II	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/10/204002_Gen-Med.pdf
+MD General Medicine	Paper III	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/10/204003_Gen-Med.pdf
+MD General Medicine	Paper IV	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/10/204004_Gen-Med.pdf
+MD General Medicine	Paper I	2007-2023	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202000_Gen-Med.pdf
+MD General Medicine	Paper II	2010-2023	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202001_Gen-Med.pdf
+MD General Medicine	Paper III	2010-2023	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202002_Gen-Med.pdf
+MD General Medicine	Paper IV	2007-2023	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202004_Gen-Med.pdf
+MD General Medicine	Paper I	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/209000KD.pdf
+MD General Medicine	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/209000KC.pdf
+MD General Medicine	Paper II	2001-2009	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202001KD.pdf
+MD General Medicine	Paper II	1996-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202001KC.pdf
+MD General Medicine	Paper III	2001-2009	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202002KD.pdf
+MD General Medicine	Paper III	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202002KC.pdf
+MD General Medicine	Paper IV	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202003KD.pdf
+MD General Medicine	Paper IV	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/202003KC.pdf
+Final MBBS · ENT	Paper I	2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526089_Oto_mbbs_mcq.pdf
+Final MBBS · ENT	Paper I	2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526089_Oto_mbbs_the.pdf
+Final MBBS · General Medicine	Paper I	2024-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526081_mbbs_mcq.pdf
+Final MBBS · General Medicine	Paper I	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526081_mbbs_the.pdf
+Final MBBS · General Medicine	Paper I	2017-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525081_mbbs.pdf
+Final MBBS · General Medicine	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524081_mbbs.pdf
+Final MBBS · General Medicine	Paper I	2005-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524081KU.pdf
+Final MBBS · General Medicine	Paper I	2001-2004	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524088KU.pdf
+Final MBBS · General Medicine	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524088KC.pdf
+Final MBBS · General Medicine	Paper II	2024-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526082_mbbs_mcq.pdf
+Final MBBS · General Medicine	Paper II	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526082_mbbs_the.pdf
+Final MBBS · General Medicine	Paper II	2017-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525082_mbbs.pdf
+Final MBBS · General Medicine	Paper II	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524082_mbbs.pdf
+Final MBBS · General Medicine	Paper II	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524082KU.pdf
+Final MBBS · General Medicine	Paper II	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524082KC.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper I	2024-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526085_mbbs_mcq.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper I	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526085_mbbs_the.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper I	2017-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525085_mbbs.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524085_mbbs.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper I	2002-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524085KU.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524089KC.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper II	2024-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526086_mbbs_mcq.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper II	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526086_mbbs_the.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper II	2017-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525086_mbbs.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper II	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524086_mbbs.pdf
+Final MBBS · Obstetrics and Gynaecology	Paper II	2002-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524086KU.pdf
+Final MBBS · Ophthalmology	Paper I	2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526088_Ophthalmology_mbbs_mcq.pdf
+Final MBBS · Ophthalmology	Paper I	2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526088_Ophthalmology_mbbs_theo.pdf
+Final MBBS · Paediatrics	Paper I	2024-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526087_mbbs_mcq.pdf
+Final MBBS · Paediatrics	Paper I	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526087_mbbs_the.pdf
+Final MBBS · Paediatrics	Paper I	2017-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525087_mbbs.pdf
+Final MBBS · Paediatrics	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524087_mbbs.pdf
+Final MBBS · Paediatrics	Paper I	2002-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524087KU.pdf
+Final MBBS · Surgery	Paper I	2024-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/07/526083_Pap-I-general-surgery-mbbs_mcq.pdf
+Final MBBS · Surgery	Paper I	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/07/526083_Pap-I-general-surgery-mbbs_theo.pdf
+Final MBBS · Surgery	Paper I	2017-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525083_mbbs.pdf
+Final MBBS · Surgery	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524083_mbbs.pdf
+Final MBBS · Surgery	Paper I	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524083KU.pdf
+Final MBBS · Surgery	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524083KC.pdf
+Final MBBS · Surgery	Paper II	2024-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526084_mbbs_mcq.pdf
+Final MBBS · Surgery	Paper II	2024-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/07/526084_Pap-II-general-surgery-mbbs_theo.pdf
+Final MBBS · Surgery	Paper II	2017-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525084_mbbs.pdf
+Final MBBS · Surgery	Paper II	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524084_mbbs.pdf
+Final MBBS · Surgery	Paper II	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524084KU.pdf
+Final MBBS · Surgery	Paper II	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524084KC.pdf
+3rd MBBS Part I · Community Medicine	Paper I	2023-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526073_mcq.pdf
+3rd MBBS Part I · Community Medicine	Paper I	2023-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526073_the.pdf
+3rd MBBS Part I · Community Medicine	Paper I	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525073_mbbs.pdf
+3rd MBBS Part I · Community Medicine	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524073_mbbs.pdf
+3rd MBBS Part I · Community Medicine	Paper I	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524073KU.pdf
+3rd MBBS Part I · Community Medicine	Paper I	2001-2005	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524077KU.pdf
+3rd MBBS Part I · Community Medicine	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524077KC.pdf
+3rd MBBS Part I · Community Medicine	Paper II	2023-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526074_mcq.pdf
+3rd MBBS Part I · Community Medicine	Paper II	2023-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526074_the.pdf
+3rd MBBS Part I · Community Medicine	Paper II	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525074_mbbs.pdf
+3rd MBBS Part I · Community Medicine	Paper II	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524074_mbbs.pdf
+3rd MBBS Part I · Community Medicine	Paper II	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524074KU.pdf
+3rd MBBS Part I · ENT	Paper I	2023-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526072_mcq.pdf
+3rd MBBS Part I · ENT	Paper I	2023-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526072_the.pdf
+3rd MBBS Part I · ENT	Paper I	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525072_mbbs.pdf
+3rd MBBS Part I · ENT	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524072_mbbs.pdf
+3rd MBBS Part I · ENT	Paper I	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524072KU.pdf
+3rd MBBS Part I · ENT	Paper I	2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524072KC.pdf
+3rd MBBS Part I · Forensic Medicine	Paper I	2023-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526075_mcq.pdf
+3rd MBBS Part I · Forensic Medicine	Paper I	2023-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526075_the.pdf
+3rd MBBS Part I · Ophthalmology	Paper I	2023-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526071_mcq.pdf
+3rd MBBS Part I · Ophthalmology	Paper I	2023-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/526071_the.pdf
+3rd MBBS Part I · Ophthalmology	Paper I	2017-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/525071_mbbs.pdf
+3rd MBBS Part I · Ophthalmology	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524071_mbbs.pdf
+3rd MBBS Part I · Ophthalmology	Paper I	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524071KU.pdf
+3rd MBBS Part I · Ophthalmology	Paper I	2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524071KC.pdf
+3rd MBBS Part I · Ophthalmology and ENT	Paper I	2001-2005	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524079KU.pdf
+3rd MBBS Part I · Ophthalmology and ENT	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524079KC.pdf
+2nd MBBS · Forensic Medicine	Paper I	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/525067_mbbs.pdf
+2nd MBBS · Forensic Medicine	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524067_mbbs.pdf
+2nd MBBS · Forensic Medicine	Paper I	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524067KU.pdf
+2nd MBBS · Forensic Medicine	Paper I	2001-2005	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524078KU.pdf
+2nd MBBS · Forensic Medicine	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524078KC.pdf
+2nd MBBS · Microbiology	Paper I	2022-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526065_mbbs_mcq.pdf
+2nd MBBS · Microbiology	Paper I	2022-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526065_mbbs_the.pdf
+2nd MBBS · Microbiology	Paper I	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/525063_mbbs.pdf
+2nd MBBS · Microbiology	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524061_mbbs.pdf
+2nd MBBS · Microbiology	Paper I	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524061KU.pdf
+2nd MBBS · Microbiology	Paper I	2001-2004	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524068KU.pdf
+2nd MBBS · Microbiology	Paper I	2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524061KC.pdf
+2nd MBBS · Microbiology	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524068KC.pdf
+2nd MBBS · Microbiology	Paper II	2022-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526066_mbbs_mcq.pdf
+2nd MBBS · Microbiology	Paper II	2022-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526066_mbbs_the.pdf
+2nd MBBS · Microbiology	Paper II	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/525064_mbbs.pdf
+2nd MBBS · Microbiology	Paper II	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524062_mbbs.pdf
+2nd MBBS · Microbiology	Paper II	2003-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524062KU.pdf
+2nd MBBS · Microbiology	Paper II	2001-2004	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524069KU.pdf
+2nd MBBS · Microbiology	Paper II	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524069KC.pdf
+2nd MBBS · Pathology	Paper I	2022-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526063_mbbs_mcq-1.pdf
+2nd MBBS · Pathology	Paper I	2022-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526063_mbbs_the.pdf
+2nd MBBS · Pathology	Paper I	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/525065_mbbs.pdf
+2nd MBBS · Pathology	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524063_mbbs.pdf
+2nd MBBS · Pathology	Paper I	2005-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524063KU.pdf
+2nd MBBS · Pathology	Paper I	2001-2004	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524070KU.pdf
+2nd MBBS · Pathology	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524070KC.pdf
+2nd MBBS · Pathology	Paper II	2022-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526064_mbbs_mcq.pdf
+2nd MBBS · Pathology	Paper II	2022-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526064_mbbs_the.pdf
+2nd MBBS · Pathology	Paper II	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/525066_mbbs.pdf
+2nd MBBS · Pathology	Paper II	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524064_mbbs.pdf
+2nd MBBS · Pathology	Paper II	2003-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524064KU.pdf
+2nd MBBS · Pathology	Paper II	2001-2004	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524075KU.pdf
+2nd MBBS · Pathology	Paper II	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524075KC.pdf
+2nd MBBS · Pharmacology	Paper I	2022-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526061_mbbs_mcq-1.pdf
+2nd MBBS · Pharmacology	Paper I	2022-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526061_mbbs_the-1.pdf
+2nd MBBS · Pharmacology	Paper I	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/525061_mbbs.pdf
+2nd MBBS · Pharmacology	Paper I	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524065_mbbs.pdf
+2nd MBBS · Pharmacology	Paper I	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524065KU.pdf
+2nd MBBS · Pharmacology	Paper I	2001-2004	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524076KU.pdf
+2nd MBBS · Pharmacology	Paper I	2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524065KC.pdf
+2nd MBBS · Pharmacology	Paper I	1990-2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524076KC.pdf
+2nd MBBS · Pharmacology	Paper II	2022-2026	MCQ	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526062_mbbs_mcq.pdf
+2nd MBBS · Pharmacology	Paper II	2022-2026	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/11/526062_mbbs_the.pdf
+2nd MBBS · Pharmacology	Paper II	2017-2025	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2026/08/525062_mbbs.pdf
+2nd MBBS · Pharmacology	Paper II	2008-2016	Theory	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524066_mbbs.pdf
+2nd MBBS · Pharmacology	Paper II	2001-2008	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524066KU.pdf
+2nd MBBS · Pharmacology	Paper II	2000	Scanned	https://www.tnmgrmu.ac.in/wp-content/uploads/2025/12/524066KC.pdf
